@@ -64,7 +64,7 @@ const inclus = [
   "La grille d'observation à refaire tous les 7 jours d'activité",
   'Ton agenda qui bloque tes soirs et te les rappelle',
   "La réponse de Sandy à une question de parent chaque semaine",
-  'La planche de gommettes que ton MINI retourne et garde à la fin',
+  'Le tableau que ton MINI dévoile et garde à la fin',
 ];
 
 const faq = [
@@ -76,7 +76,7 @@ const faq = [
 ];
 const jsonld = [
   { '@context': 'https://schema.org', '@type': 'Product', name: 'Décode ton MINI : le parcours du soir', description: "Un parcours de 21 jours d'activité : un geste par jour à faire avec son enfant, relié au réflexe archaïque en jeu.",
-    brand: { '@id': PROD_URL + '/#cabinet' }, image: PROD_URL + '/img/gommettes.svg',
+    brand: { '@id': PROD_URL + '/#cabinet' }, image: PROD_URL + '/img/tableau-soir.svg',
     offers: { '@type': 'Offer', price: PREVENTE_PRIX, priceCurrency: 'EUR', availability: 'https://schema.org/PreOrder', url: PROD_URL + '/programme' } },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ];
@@ -153,10 +153,10 @@ const jsonld = [
 
     <section>
       <div class="wrap lp-two lp-center">
-        <img class="lp-tableau" src={url('/img/gommettes.svg')} alt="Les 21 gommettes du programme : un petit visage rouge et hérissé au jour 1, de plus en plus pâle et calme, jusqu'au dernier qui s'endort au jour 21" width="518" height="234" loading="lazy">
+        <img class="lp-tableau" src={url('/img/tableau-soir.svg')} alt="Le tableau du parcours du soir : un petit bonhomme qui dort bien dans son lit, sous sa couette à pois, avec son doudou, la lune à la fenêtre" width="700" height="300" loading="lazy">
         <div>
-          <h2>Chaque gommette retournée fait apparaître un petit visage un peu plus calme que la veille</h2>
-          <p>Après son geste, ton enfant retourne la gommette du jour. Le premier visage est rouge et tout hérissé, et le dernier s'endort au jour 21. Ton MINI peut ensuite garder sa planche.</p>
+          <h2>Chaque gommette retournée dévoile un morceau du tableau du parcours</h2>
+          <p>Après son geste, ton enfant retourne la gommette du jour et découvre un nouveau morceau. Pour le parcours du soir, le tableau complet montre un petit bonhomme qui dort bien, et ton MINI peut le garder.</p>
           <p>De ton côté, tu refais la même grille d'observation tous les 7 jours d'activité, pour voir ce qui bouge.</p>
         </div>
       </div>
@@ -199,7 +199,7 @@ const jsonld = [
 <style is:global>
 /* Hallmark · checked: 2026-11-14 · genre: editorial (inferred)
  * floor: fixed 7a, 26a, 48, 49a, 54, 63 · structural: printed (3, 44c, 58, 59, 77)
- * dismissed 80 · la planche montre les gommettes du programme que l'enfant retourne, c'est le produit vendu et pas un dessin de décor
+ * dismissed 80 · le tableau du soir est la récompense que l'enfant dévoile dans le programme, c'est le produit vendu et pas un dessin de décor
  * built: the project · redesign: polish · v2.0.0 */
 .lp-hero{padding:56px 0 72px;background:linear-gradient(180deg,var(--ivory) 0%,var(--aqua) 100%)}
 .lp-hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}

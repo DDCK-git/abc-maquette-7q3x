@@ -63,10 +63,13 @@ Le texte de l'article…
 
 Aujourd'hui le site est publié sur une adresse provisoire GitHub Pages, **non indexée** (balise `noindex` et `robots.txt` fermé).
 
-1. **Choisir l'hébergeur définitif.** GitHub Pages ne sait pas faire de vraies redirections 301. Pour garder tout le référencement, préférer Cloudflare Pages ou Netlify (gratuits), qui lisent `public/_redirects`. Commande de compilation : `npm run build`, dossier publié : `dist`.
-2. **Variables de compilation** pour la production : `SITE_URL=https://www.abcdesreflexes.com`, `BASE_PATH=/`, `PREVIEW=0`. Sans `PREVIEW=1`, le site devient indexable.
-3. **Domaine** : il est chez Squarespace Domains, la messagerie chez Google. Il suffit de faire pointer `www` (et le domaine nu) vers le nouvel hébergeur. **Ne pas toucher aux enregistrements MX**, sinon les e-mails s'arrêtent.
-4. **Après la bascule** : déclarer le plan du site dans Google Search Console et vérifier quelques anciennes adresses.
+Hébergeur retenu (2026-11-29) : **Cloudflare Pages**, offre gratuite. Il lit `public/_redirects` (redirections 301 des anciennes adresses Wix) et `public/_headers` (cache et en-têtes de sécurité), ce que GitHub Pages ne fait pas. Le site compilé en configuration de production a été vérifié en local avec ces en-têtes le 2026-11-29 : aucune ressource bloquée.
+
+1. **Créer le projet Cloudflare Pages** : compte Cloudflare, puis Workers & Pages > Create > Pages > Connect to Git, et choisir ce dépôt. Commande de compilation : `npm run build`. Dossier publié : `dist`. La version de Node est fixée par le fichier `.node-version`.
+2. **Variables de compilation** (Settings > Variables and Secrets) : `SITE_URL=https://www.abcdesreflexes.com`, `BASE_PATH=/`, `PREVIEW=0`. Sans `PREVIEW=1`, le site devient indexable.
+3. **Vérifier sur l'adresse `….pages.dev`** que Cloudflare donne au projet, avant de toucher au domaine : accueil, un article dont l'adresse porte un accent, `/about-1` (doit renvoyer vers `/formations`), `/blog/tags/x` (doit renvoyer vers `/blog`), `/politique-en-matière-de-cookies`, une adresse inexistante (page 404), la démo dans `/programme`.
+4. **Domaine** : dans le projet, Custom domains > ajouter `www.abcdesreflexes.com` puis `abcdesreflexes.com`. Le domaine est chez Squarespace Domains, la messagerie chez Google : créer chez Squarespace les enregistrements que Cloudflare indique (un CNAME pour `www`). **Ne pas toucher aux enregistrements MX**, sinon les e-mails s'arrêtent. Le domaine nu doit rediriger vers `www`.
+5. **Après la bascule** : déclarer le plan du site dans Google Search Console, vérifier quelques anciennes adresses, puis résilier l'abonnement Wix à son échéance. L'adresse provisoire GitHub Pages continue de fonctionner, non indexée.
 
 ## La page de prévente des parcours
 

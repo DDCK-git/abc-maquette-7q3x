@@ -24,13 +24,13 @@ const indigo = [
   ['indigo', 'Toulouse', 'du 12 au 13 juin 2027', '2027-06-13'],
 ];
 const modules = [
-  ['rouge', 'Rouge', "J'intègre le mouvement dans ma vie", 'Module de base'],
-  ['orange', 'Orange', "Je m'équilibre en toute situation", 'Module complémentaire'],
-  ['jaune', 'Jaune', 'Je me prépare à re-naître', 'Module complémentaire'],
-  ['vert', 'Vert', 'Je prends soin de ma ré-flexibilité', 'Module complémentaire'],
-  ['violet', 'Violet', 'Je deviens praticien spécialisé en Arc-en-flex', 'Module de certification'],
-  ['indigo', 'Indigo', 'Je décode le corps pour mieux accompagner', 'Module complémentaire'],
+  ['rouge', 'Rouge', "J'intègre le mouvement dans ma vie", 'Étape 1 · Module de base'],
+  ['orange', 'Orange', "Je m'équilibre en toute situation", 'Étape 2'],
+  ['jaune', 'Jaune', 'Je me prépare à re-naître', 'Étape 3'],
+  ['vert', 'Vert', 'Je prends soin de ma ré-flexibilité', 'Étape 4'],
+  ['violet', 'Violet', 'Je deviens praticien spécialisé en Arc-en-flex', 'Étape 5 · Certification'],
 ];
+const indigo_mod = ['indigo', 'Indigo', 'Je décode le corps pour mieux accompagner', 'Module complémentaire'];
 const today = new Date().toISOString().slice(0, 10);
 const past = (end: string) => end < today;
 const phone = '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>';
@@ -93,14 +93,24 @@ const course = {
 
   <section id="modules">
     <div class="wrap">
-      <div class="head"><h2>La formation avance module par module jusqu'à la certification</h2><p class="lead">L'objectif est de te rendre autonome, pertinent(e) et solide dans ta pratique.</p></div>
-      <div class="mods">
+      <div class="head"><h2>Le cursus de certification se suit en cinq modules</h2><p class="lead">Tout commence par le module rouge, obligatoire pour entrer dans le cursus. Viennent ensuite les modules orange, jaune et vert, puis le module violet, qui donne la certification.</p></div>
+      <ol class="mods">
         {modules.map(([c, n, t, k]) => (
-          <a class="mod" href={'https://www.arc-en-flex.fr/module-' + c + '/'} target="_blank" rel="noopener">
+          <li><a class="mod" href={'https://www.arc-en-flex.fr/module-' + c + '/'} target="_blank" rel="noopener">
             <img {...pic('/img/module-' + c + '.jpg')} alt="" loading="lazy">
             <div><small class="mod-kind">{k}</small><span><i class={'dot m-' + c}></i>Module {n}</span><b>{t}</b></div>
-          </a>
+          </a></li>
         ))}
+      </ol>
+      <div class="mod-extra">
+        <a class="mod" href={'https://www.arc-en-flex.fr/module-' + indigo_mod[0] + '/'} target="_blank" rel="noopener">
+          <img {...pic('/img/module-' + indigo_mod[0] + '.jpg')} alt="" loading="lazy">
+          <div><small class="mod-kind">{indigo_mod[3]}</small><span><i class={'dot m-' + indigo_mod[0]}></i>Module {indigo_mod[1]}</span><b>{indigo_mod[2]}</b></div>
+        </a>
+        <div class="stack">
+          <h3>Le module Indigo est ouvert à tous, en complément</h3>
+          <p>Il est accessible sans prérequis : pas besoin d'avoir suivi le module rouge. Il ne fait pas partie du cursus de certification et ne donne pas de titre de praticien.</p>
+        </div>
       </div>
     </div>
   </section>

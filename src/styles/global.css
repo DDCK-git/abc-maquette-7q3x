@@ -319,3 +319,14 @@ footer .legal a{display:inline;padding:0}
 @media (max-width:1180px){.avis-btn.prev{left:-8px}.avis-btn.next{right:-8px}}
 @media (max-width:900px){.avis-track>li{flex-basis:calc((100% - 24px)/2)}}
 @media (max-width:600px){.avis-track{gap:16px}.avis-track>li{flex-basis:85%}.avis-card{padding:22px}.avis-btn{top:auto;bottom:-6px;transform:none}.avis-btn.prev{left:auto;right:64px}.avis-btn.next{right:8px}.avis-note{margin-top:64px}}
+
+ol.mods{list-style:none;padding:0;margin:0;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+ol.mods .mod div{padding:14px 14px 18px}
+ol.mods .mod b{font-size:15.5px}
+@media (max-width:1100px){ol.mods{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:900px){ol.mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){ol.mods{grid-template-columns:minmax(0,1fr)}}
+ol.mods li{display:flex}
+ol.mods li .mod{flex:1}
+.mod-extra{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,4fr);gap:32px;align-items:center;margin-top:48px;padding-top:40px;border-top:1px solid var(--line)}
+@media (max-width:900px){.mod-extra{grid-template-columns:minmax(0,1fr);gap:20px}.mod-extra .stack{order:-1}}

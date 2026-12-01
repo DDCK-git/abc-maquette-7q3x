@@ -4,7 +4,7 @@ export const RDV = 'https://perfactive.fr/l-abc-des-reflexes/info';
 export const INSTA = 'https://www.instagram.com/sandy_abcdesreflexes/';
 // Identifiant du flux Instagram sur behold.so : dans le tableau de bord Behold, ouvre le flux puis copie la fin de
 // son adresse JSON (https://feeds.behold.so/<identifiant>). Laisse vide tant que le compte n'est pas connecté.
-export const BEHOLD_FEED_ID = '';
+export const BEHOLD_FEED_ID = '9VX3uG76xKLbtBEWk96w';
 export const FACEBOOK = 'https://www.facebook.com/abcdesreflexes/';
 export const LINKEDIN = 'https://www.linkedin.com/in/sandy-stevens-65b006189/';
 export const TEL = '+33769358485';

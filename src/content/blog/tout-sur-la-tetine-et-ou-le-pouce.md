@@ -3,6 +3,7 @@ title: "Tout sur la tétine et/ou le pouce"
 date: 2022-12-14
 description: "Comment aider son enfant à arrêter le pouce ou la tétine ? Pourquoi ce besoin ? Comment le dépasser naturellement ?"
 cover: /img/blog/couvertures/tetine.jpg
+cover_alt: "Tétine bleue et jaune au premier plan, sur un fond flou aux couleurs pastel"
 tags:
   - "abc des réflexes"
   - "réflexes archaïques alsace"

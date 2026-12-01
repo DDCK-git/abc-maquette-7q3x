@@ -3,6 +3,7 @@ title: "Réflexe de Moro et sommeil : pourquoi ton enfant dort mal"
 date: 2026-07-26
 description: "Ton enfant se réveille en sursaut, dort les bras en croix, sursaute au moindre bruit ? Ce n'est peut-être pas une question de rituel du soir, mais de réflexe de Moro resté actif. Découvre les signes à repérer et pourquoi le système nerveux doit d'abord se sentir en sécurité avant que le sommeil puisse suivre."
 cover: /img/blog/couvertures/moro-sommeil.jpg
+cover_alt: "Enfant allongé la tête enfouie sous un drap, les mains crispées sur le tissu, cheveux en bataille"
 tags:
   - "réflexes archaïques"
   - "troubles du sommeil bébé"
@@ -16,7 +17,7 @@ meta_description: "Le réflexe de Moro peut expliquer les réveils nocturnes et 
 ancienne_adresse: "mon-enfant-dort-mal-et-si-c-était-le-réflexe-de-moro"
 ---
 
-![](/img/blog/mon-enfant-dort-mal-et-si-c-etait-le-reflexe-de-moro-1.jpg)
+![Enfant la tête sous un drap sur un fond turquoise, avec le titre « Mon enfant dort mal : les cauchemars, 5 clés à connaître »](/img/blog/mon-enfant-dort-mal-et-si-c-etait-le-reflexe-de-moro-1.jpg)
 
 ### Mini-guide pour repérer les signes et agir dès ce soir
 

@@ -31,6 +31,9 @@ content:
       - name: cover
         label: Image de couverture
         type: image
+      - name: cover_alt
+        label: Description de l'image de couverture (ce qu'on y voit, pour Google et les personnes malvoyantes)
+        type: string
       - name: tags
         label: Mots-clés
         type: string

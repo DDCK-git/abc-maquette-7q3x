@@ -3,6 +3,7 @@ title: "Présentation de mon parcours de thérapeute en réflexes archaïques"
 date: 2021-11-06
 description: "Soyez les bienvenus sur ce blog, c'est un peu chez moi ici, alors permettez-moi de me présenter ! Vous lisez ces lignes parce que vous..."
 cover: /img/blog/couvertures/parcours.jpg
+cover_alt: "Fillette de dos, masque et cape jaunes, qui montre ses biceps devant un fond turquoise"
 tags: []
 ancienne_adresse: "gérez-votre-blog-depuis-votre-site-live"
 ---

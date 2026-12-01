@@ -3,6 +3,7 @@ title: "5 jeux malins à faire avec un Pop it"
 date: 2021-12-23
 description: "Un pop it, kézako ? Star des cours de récré, c’est à l’origine un objet pour stimuler les capacités cognitives et motrices d'enfants..."
 cover: /img/blog/couvertures/popit.jpg
+cover_alt: "Main qui tient un pop-it carré jaune et violet, sur un fond rose"
 tags:
   - "abc des réflexes"
   - "réflexes archaïques alsace"
@@ -34,31 +35,31 @@ Comment faire varier l'utilisation d'un pop it ?
 
 En jouant, on travaille en parallèle la motricité fine, la dextérité et le sens de la stratégie... Et les réflexes d'agrippement et de Babkin. 👌
 
-![](/img/blog/5-jeux-malins-a-faire-avec-un-pop-it-1.jpg)
+![Pop-it octogonal aux couleurs de l'arc-en-ciel, posé sur un fond jaune](/img/blog/5-jeux-malins-a-faire-avec-un-pop-it-1.jpg)
 
 ### La dernière bulle du pop-it
 
 Chaque joueur, à tour de rôle, appuie sur une, deux ou trois bulles de la même rangée. Celui qui appuie sur la dernière bulle a perdu.
 
-![](/img/blog/5-jeux-malins-a-faire-avec-un-pop-it-2.jpg)
+![Pop-it en forme de glace à l'eau, jaune, rose et bleu, sur un fond bleu clair](/img/blog/5-jeux-malins-a-faire-avec-un-pop-it-2.jpg)
 
 ### Une bille cachée dans un pop-it
 
 Un joueur cache une bille sous une des bulles du pop-it puis le retourne pour jouer. À tour de rôle, les joueurs lancent un dé qui déterminera le nombre de bulles à éclater. Celui qui tombe sur la bille a perdu la manche et obtient les points correspondant au nombre de bulles restantes. On cache à nouveau la bille pour que la partie continue. À la fin du nombre de manches déterminé, celui qui a le plus de points a perdu.
 
-![](/img/blog/5-jeux-malins-a-faire-avec-un-pop-it-3.jpg)
+![Pop-it rond aux couleurs de l'arc-en-ciel, sur un fond mauve](/img/blog/5-jeux-malins-a-faire-avec-un-pop-it-3.jpg)
 
 ### Deux jeux pop-it et deux dés
 
 Chaque joueur a un pop-it avec le même nombre de bulles. Chacun à leur tour, les joueurs lancent 2 dés et éclatent le nombre de bulles correspondantes. Le premier qui a éclaté toutes les bulles de son pop-it a gagné la partie.
 
-![](/img/blog/5-jeux-malins-a-faire-avec-un-pop-it-4.jpg)
+![Pop-it en forme de licorne multicolore, sur un fond rose](/img/blog/5-jeux-malins-a-faire-avec-un-pop-it-4.jpg)
 
 ### Un jeu pop-it et un dé
 
 Prenez un seul pop-it pour tous les joueurs. À tour de rôle, chaque joueur lance le dé et éclate le nombre de bulles indiqué. Celui qui éclate en dernier les bulles restantes a perdu.
 
-![](/img/blog/5-jeux-malins-a-faire-avec-un-pop-it-5.jpg)
+![Pop-it en forme de cœur aux couleurs de l'arc-en-ciel, entouré de petits cœurs brillants sur un fond orange](/img/blog/5-jeux-malins-a-faire-avec-un-pop-it-5.jpg)
 
 ### Faire sauter une bille dans un pop-it
 

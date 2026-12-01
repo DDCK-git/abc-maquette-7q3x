@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { url, pic, TEL, TEL_AFFICHE, EMAIL, PROD_URL } from '../lib/site';
+import { url, pic, TEL, TEL_AFFICHE, EMAIL, PROD_URL, breadcrumb } from '../lib/site';
 
 // Dates des cursus : [couleur, nom, libellé, date de fin (AAAA-MM-JJ)]. Une date passée s'affiche « terminé » toute seule.
 const alsace = [
@@ -43,7 +43,7 @@ const course = {
   inLanguage: 'fr',
 };
 ---
-<Base title="Formation en réflexes archaïques · Parcours certifiant Arc-en-Flex® en Alsace et en Belgique" description="Le cursus complet de certification praticien Arc-en-Flex® avec Sandy Stevens : modules, dates en Alsace (Obernai) et en Belgique, réservation." current="formations" path="/formations" image="/img/salle-formation.jpg" jsonld={[course]}>
+<Base title="Formation en réflexes archaïques · Parcours certifiant Arc-en-Flex® en Alsace et en Belgique" description="Le cursus complet de certification praticien Arc-en-Flex® avec Sandy Stevens : modules, dates en Alsace (Obernai) et en Belgique, réservation." current="formations" path="/formations" image="/img/salle-formation.jpg" imageAlt="La salle de formation avec ses tapis et ses coussins de toutes les couleurs" jsonld={[course, breadcrumb([['Formations', '/formations']])]}>
   <section class="page-hero">
     <div class="wrap ph-grid">
       <div>

@@ -3,6 +3,7 @@ title: "L’enfer des devoirs : pourquoi ça dérape si vite ?"
 date: 2025-11-20
 description: "Un simple timer visuel peut transformer le moment des devoirs : moins d’opposition, moins de stress, plus de concentration. Découvrez pourquoi et comment l’utiliser efficacement avec votre enfant."
 cover: /img/blog/couvertures/devoirs.jpg
+cover_alt: "Sablier posé sur un fond bleu"
 tags:
   - "réflexes archaïques"
   - "crises devoirs"
@@ -58,7 +59,7 @@ Bref : **leur cerveau interprète les devoirs comme une menace**, pas comme une 
 
 ## ⏳ Le timer visuel : l’outil le plus simple… et le plus efficace
 
-![Découvrez comment un simple timer visuel peut apaiser le moment des devoirs, réduire l’opposition, favoriser la concentration et diminuer le stress chez l’enfant.](/img/blog/l-enfer-des-devoirs-pourquoi-ca-derape-si-vite-1.jpg)
+![Minuteur visuel bleu à cadran de 60 minutes, avec un arc-en-ciel qui montre le temps restant](/img/blog/l-enfer-des-devoirs-pourquoi-ca-derape-si-vite-1.jpg)
 
 Le timer visuel est un outil pédagogique extrêmement puissant pour une raison simple :
 

@@ -36,13 +36,14 @@ const article = {
   datePublished: post.data.date.toISOString().slice(0, 10),
   inLanguage: 'fr',
   image: post.data.cover ? PROD_URL + post.data.cover : undefined,
+  url: PROD_URL + encodeURI(postPath(post)),
   author: { '@type': 'Person', name: 'Sandy Stevens', url: PROD_URL + '/#sandy' },
   publisher: { '@id': PROD_URL + '/#cabinet' },
   mainEntityOfPage: PROD_URL + encodeURI(postPath(post)),
   keywords: post.data.tags.join(', ') || undefined,
 };
 ---
-<Base title={pageTitle} description={description} current="blog" path={postPath(post)} image={post.data.cover} type="article" jsonld={[article, fil]}>
+<Base title={pageTitle} description={description} current="blog" path={postPath(post)} image={post.data.cover} imageAlt={post.data.cover_alt || (post.data.cover ? post.data.title : undefined)} published={post.data.date.toISOString().slice(0, 10)} type="article" jsonld={[article, fil]}>
   <article class="article">
     <div class="wrap narrow">
       <header>
@@ -50,7 +51,7 @@ const article = {
         <h1>{post.data.title}</h1>
         <div class="meta"><img src={pic('/img/sandy-vignette.png').src} alt="" width="44" height="44"><span><b style="color:var(--ink)">Sandy Stevens</b><br><time datetime={post.data.date.toISOString().slice(0, 10)}>{dateFr(post.data.date)}</time> · {minutes} min de lecture</span></div>
       </header>
-      {!hasImage && post.data.cover && <img class="cover-img" {...pic(post.data.cover)} alt="" fetchpriority="high">}
+      {!hasImage && post.data.cover && <img class="cover-img" {...pic(post.data.cover)} alt={post.data.cover_alt || ''} fetchpriority="high">}
       <div class="prose"><Content /></div>
       {!hasButton && (
         <div class="end">

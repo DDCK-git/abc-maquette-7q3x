@@ -3,6 +3,7 @@ title: "M comme réflexe de Moro"
 date: 2022-02-10
 description: "Zoom sur le réflexe de Moro : ses conséquences quand il n'est pas intégré et son impact négatif sur le sommeil et la gestion du stress."
 cover: /img/blog/couvertures/moro.jpg
+cover_alt: "Homme surpris, la bouche ouverte et les mains écartées, sur un fond jaune"
 tags:
   - "abc des réflexes"
   - "réflexes archaïques alsace"
@@ -42,15 +43,15 @@ Mature et intégré, **Le réflexe de** **Moro** laisse place au réflexe de Str
 
 ## 🟡 Portrait de Margot, une petite fille dont le réflexe de Moro n'est pas intégré.
 
-![](/img/blog/m-comme-reflexe-de-moro-1.jpg)
-![](/img/blog/m-comme-reflexe-de-moro-2.jpg)
-![](/img/blog/m-comme-reflexe-de-moro-3.jpg)
-![](/img/blog/m-comme-reflexe-de-moro-4.jpg)
-![](/img/blog/m-comme-reflexe-de-moro-5.jpg)
+![Diapositive illustrée : Sandy dessinée face à une fillette qui dit « No ! » ; les parents de Margot la décrivent toujours dans l'opposition](/img/blog/m-comme-reflexe-de-moro-1.jpg)
+![Diapositive illustrée : une fillette marche les bras tendus sous la lune ; Margot s'endort difficilement, fait des cauchemars et a peur du noir](/img/blog/m-comme-reflexe-de-moro-2.jpg)
+![Diapositive illustrée : une fillette se bouche les oreilles près d'un haut-parleur ; Margot est très sensible au bruit et épuisée après la classe](/img/blog/m-comme-reflexe-de-moro-3.jpg)
+![Diapositive illustrée : une fillette la tête entre les mains et des émojis de colère et de larmes ; Margot a des comportements excessifs en fin de journée](/img/blog/m-comme-reflexe-de-moro-4.jpg)
+![Diapositive illustrée : Sandy dessinée ; parmi les réflexes intégrés avec Margot, celui de Moro](/img/blog/m-comme-reflexe-de-moro-5.jpg)
 
 ## 🟡 Les indices d'un réflexe de Moro non intégré :
 
-![difficultés de concentration, problèmes pour canaliser ses émotions, tendance à être dans l'opposition. ](/img/blog/m-comme-reflexe-de-moro-6.jpg)
+![Liste orange « Réflexe de Moro » : concentration et bruit, besoin de rituels, inquiétude, insomnies, opposition, frustration](/img/blog/m-comme-reflexe-de-moro-6.jpg)
 
 *Conséquences possibles d'un réflexe de Moro actif*
 
@@ -66,7 +67,7 @@ Attention, ces éléments peuvent varier d'une personne à une autre ! Il s'agit
 
 ## 1. Les cauchemars : 5 clés à connaitre
 
-![Que sont les cauchemars, à quoi servent-ils, que peuvent-ils nous apprendre ? Le travail sur les réflexes archaïques peut aider à résoudre le problème.](/img/blog/m-comme-reflexe-de-moro-7.jpg)
+![Nouveau-né en grenouillère blanche, avec des flèches roses et orange autour des bras et des jambes](/img/blog/m-comme-reflexe-de-moro-7.jpg)
 
 *Mon enfant dort mal et fait des cauchemars : 5 clés à connaître*
 

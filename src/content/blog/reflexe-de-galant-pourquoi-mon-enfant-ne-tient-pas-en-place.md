@@ -3,6 +3,7 @@ title: "Réflexe de Galant : pourquoi mon enfant ne tient pas en place ?"
 date: 2026-04-01
 description: "Ton enfant se tortille sur sa chaise, bouge sans arrêt, n’arrive pas à rester assis. Et si ce n’était pas un problème de comportement… mais un réflexe archaïque encore actif ? Le réflexe de Galant est souvent en cause chez les enfants qui ne tiennent pas en place."
 cover: /img/blog/couvertures/galant.jpg
+cover_alt: "Jeune enfant de dos près d'un ballon gonflable à la piscine, avec un sourire dessiné à la crème solaire dans le dos"
 tags:
   - "réflexes archaïques"
   - "bougeotte"

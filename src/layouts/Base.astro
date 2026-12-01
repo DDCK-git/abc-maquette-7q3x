@@ -13,18 +13,20 @@ interface Props {
   current?: string;
   path: string;            // adresse de la page sur le site final, ex. « /formations »
   image?: string;          // image de partage (chemin « /img/… »)
+  imageAlt?: string;       // texte alternatif de l'image de partage
+  published?: string;      // date de publication (articles), ex. « 2026-07-26 »
   type?: 'website' | 'article';
   jsonld?: object[];
   noindex?: boolean;
 }
-const { title, description, current = '', path, image = '/img/cabinet.jpg', type = 'website', jsonld = [], noindex = false } = Astro.props;
+const { title, description, current = '', path, image = '/img/cabinet.jpg', imageAlt = "Le cabinet de Sandy à Obernai, avec son fauteuil, ses affiches et son panier de balles", published, type = 'website', jsonld = [], noindex = false } = Astro.props;
 const canonical = PROD_URL + (path === '/' ? '/' : encodeURI(path));
 const ogImage = PROD_URL + image;
 
 // Fiche du cabinet pour les moteurs de recherche et les assistants (faits repris du site et de la page Perfactive)
 const cabinet = {
   '@context': 'https://schema.org',
-  '@type': 'LocalBusiness',
+  '@type': ['LocalBusiness', 'HealthAndBeautyBusiness'],
   '@id': PROD_URL + '/#cabinet',
   name: "L'ABC des Réflexes",
   description: "Cabinet spécialisé dans l'intégration des réflexes archaïques pour les enfants, les adolescents et les adultes, à Obernai.",
@@ -32,6 +34,7 @@ const cabinet = {
   telephone: TEL,
   email: EMAIL,
   image: PROD_URL + '/img/cabinet.jpg',
+  logo: PROD_URL + '/img/logo.png',
   priceRange: '65 € - 95 €',
   address: { '@type': 'PostalAddress', streetAddress: '1 place des Fines Herbes', postalCode: '67210', addressLocality: 'Obernai', addressCountry: 'FR' },
   areaServed: ['Obernai', 'Strasbourg', 'Colmar'],
@@ -58,7 +61,7 @@ const nav = [
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content={description}>
-{(PREVIEW || noindex) && <meta name="robots" content="noindex, nofollow, noarchive">}
+{(PREVIEW || noindex) ? <meta name="robots" content="noindex, nofollow, noarchive"> : <meta name="robots" content="index, follow, max-image-preview:large">}
 <link rel="canonical" href={canonical}>
 <link rel="icon" type="image/png" href={url('/favicon.png')}>
 <link rel="alternate" type="application/rss+xml" title="Le blog de l'ABC des réflexes" href={url('/blog-feed.xml')}>
@@ -69,7 +72,13 @@ const nav = [
 <meta property="og:description" content={description}>
 <meta property="og:url" content={canonical}>
 <meta property="og:image" content={ogImage}>
+<meta property="og:image:alt" content={imageAlt}>
+{published && <meta property="article:published_time" content={published}>}
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content={title}>
+<meta name="twitter:description" content={description}>
+<meta name="twitter:image" content={ogImage}>
+<meta name="twitter:image:alt" content={imageAlt}>
 <script type="application/ld+json" set:html={JSON.stringify(cabinet)}></script>
 {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)}></script>)}
 <style is:global>html,body{overflow-x:clip}</style>

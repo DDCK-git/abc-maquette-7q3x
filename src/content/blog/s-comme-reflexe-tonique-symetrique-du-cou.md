@@ -3,6 +3,7 @@ title: "S comme réflexe tonique Symétrique du cou"
 date: 2022-03-06
 description: "Le réflexe tonique Symétrique du cou stimule la marche à 4 pattes. Cette étape motrice est déterminante pour les apprentissages scolaires."
 cover: /img/blog/couvertures/tonique-symetrique.jpg
+cover_alt: "Bébé à quatre pattes sur un parquet clair, le visage hors cadre"
 tags:
   - "abc des réflexes"
   - "réflexes archaïques alsace"
@@ -28,11 +29,11 @@ ancienne_adresse: "s-comme-réflexe-tonique-symétrique-du-cou"
 
 ## 🟠 Portrait de Soizic, une petite fille dont le réflexe tonique Symétrique n'est pas intégré.
 
-![](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-1.jpg)
-![](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-2.jpg)
-![](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-3.jpg)
-![](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-4.jpg)
-![](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-5.jpg)
+![Diapositive illustrée : une fillette assise en W devant un cube ; Soizic consulte sur les conseils de son ostéopathe](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-1.jpg)
+![Diapositive illustrée : une fillette sous deux bulles, vélo et natation ; Soizic a très peur de faire du vélo et perd l'équilibre](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-2.jpg)
+![Diapositive illustrée : une fillette penchée sur sa feuille à son bureau ; Soizic a le nez sur sa feuille quand elle écrit et recopie lentement](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-3.jpg)
+![Diapositive illustrée : une fillette entre une bulle avec un point d'interrogation et une bulle cochée ; le bilan chez l'ophtalmologue ne montre aucun problème de vue](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-4.jpg)
+![Diapositive illustrée : Sandy dessinée et une ampoule ; la piste du réflexe tonique symétrique du cou pour Soizic](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-5.jpg)
 
 ## 🟠 La marche à 4 pattes : une étape essentielle pour l'intégration du réflexe tonique Symétrique du cou.
 
@@ -46,9 +47,9 @@ ancienne_adresse: "s-comme-réflexe-tonique-symétrique-du-cou"
 
 ## 🟠 10 raisons de favoriser la marche à 4 pattes :
 
-![](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-6.jpg)
-![](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-7.jpg)
-![](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-8.jpg)
-![](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-9.jpg)
-![](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-10.jpg)
-![](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-11.jpg)
+![Notification d'un message de Sandy Stevens sur la marche à 4 pattes chez les bébés, avec la photo d'un bébé à quatre pattes](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-6.jpg)
+![Diapositive rose, raisons 1 et 2 de développer la marche à 4 pattes : motricité fine de la main, stabilité de l'épaule ; un bébé à quatre pattes](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-7.jpg)
+![Diapositive rose, raisons 3 et 4 de développer la marche à 4 pattes : perception de l'espace, dissociation des deux côtés du corps ; un bébé à quatre pattes](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-8.jpg)
+![Diapositive rose, raisons 5 et 6 de développer la marche à 4 pattes : vision de près, haut et bas du corps ; un bébé à quatre pattes](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-9.jpg)
+![Diapositive rose, raisons 7 et 8 de développer la marche à 4 pattes : posture, système vestibulaire ; un enfant à quatre pattes sur une passerelle en bois](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-10.jpg)
+![Diapositive rose, raisons 9 et 10 de développer la marche à 4 pattes : les deux hémisphères, coordination des yeux ; un bébé à quatre pattes](/img/blog/s-comme-reflexe-tonique-symetrique-du-cou-11.jpg)

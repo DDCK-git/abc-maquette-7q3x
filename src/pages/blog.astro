@@ -1,10 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
-import { allPosts } from '../lib/site';
+import { allPosts, breadcrumb } from '../lib/site';
 const posts = await allPosts();
 ---
-<Base title="Le blog · L'ABC des réflexes" description="Les comportements du quotidien décodés avec l'éclairage des réflexes archaïques : sommeil, devoirs, posture, bouche, émotions." current="blog" path="/blog">
+<Base title="Le blog · L'ABC des réflexes" description="Les comportements du quotidien décodés avec l'éclairage des réflexes archaïques : sommeil, devoirs, posture, bouche, émotions." current="blog" path="/blog" jsonld={[breadcrumb([['Blog', '/blog']])]}>
   <section class="page-hero">
     <div class="wrap">
       

@@ -52,3 +52,12 @@ export function readingMinutes(body: string | undefined) {
   const words = (body || '').replace(/!\[[^\]]*\]\([^)]*\)/g, ' ').split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.round(words / 200));
 }
+
+/** Fil d'Ariane pour les moteurs de recherche : [[nom, chemin], …], l'accueil est ajouté en tête */
+export const breadcrumb = (items: [string, string][]) => ({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [['Accueil', '/'], ...items].map(([name, path], i) => ({
+    '@type': 'ListItem', position: i + 1, name, item: PROD_URL + encodeURI(path),
+  })),
+});

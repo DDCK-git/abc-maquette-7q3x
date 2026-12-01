@@ -3,6 +3,7 @@ title: "G comme Réflexe de Galant"
 date: 2021-12-15
 description: "Le réflexe de galant actif peut avoir pour conséquences : énurésie, bougeotte, hyperactivité, difficultés de concentration."
 cover: /img/blog/couvertures/galant.jpg
+cover_alt: "Jeune enfant de dos près d'un ballon gonflable à la piscine, avec un sourire dessiné à la crème solaire dans le dos"
 tags:
   - "abc des réflexes"
   - "réflexes archaïques alsace"
@@ -23,15 +24,15 @@ ancienne_adresse: "g-comme-réflexe-de-galant"
 
 ## 🟡 Portrait de Gaëtan, un petit garçon dont le réflexe de Galant n'est pas intégré.
 
-![](/img/blog/g-comme-reflexe-de-galant-1.jpg)
-![](/img/blog/g-comme-reflexe-de-galant-2.jpg)
-![](/img/blog/g-comme-reflexe-de-galant-3.jpg)
-![](/img/blog/g-comme-reflexe-de-galant-4.jpg)
-![](/img/blog/g-comme-reflexe-de-galant-5.jpg)
+![Diapositive illustrée : un garçon court près d'un trampoline ; Sandy présente Gaëtan, « boule d'énergie » qui ne tient pas en place](/img/blog/g-comme-reflexe-de-galant-1.jpg)
+![Diapositive illustrée : un garçon repousse deux cœurs ; Gaëtan ne supporte pas d'être câliné et joue trop brusquement](/img/blog/g-comme-reflexe-de-galant-2.jpg)
+![Diapositive illustrée : un garçon devant une flaque ; Gaëtan a du mal à rester assis et à se concentrer, ses parents évoquent un TDA/H](/img/blog/g-comme-reflexe-de-galant-3.jpg)
+![Diapositive illustrée : un garçon près d'un lit ; Gaëtan fait encore pipi au lit et n'ose pas dormir chez ses copains](/img/blog/g-comme-reflexe-de-galant-4.jpg)
+![Diapositive illustrée : Sandy dessinée ; parmi les réflexes travaillés avec Gaëtan, celui de Galant](/img/blog/g-comme-reflexe-de-galant-5.jpg)
 
 ## 🟡 Les indices d'un réflexe de Galant non intégré :
 
-![](/img/blog/g-comme-reflexe-de-galant-6.jpg)
+![Liste « Bingo du réflexe de Galant » : manque de concentration, hypervigilance, agitation, énurésie, sensibilité du dos, source Arc en Flex](/img/blog/g-comme-reflexe-de-galant-6.jpg)
 
 Pour évaluer si un réflexe est intégré ou non, des tests physiques doivent être effectués par un praticien certifié.
 
@@ -47,7 +48,7 @@ Attention, ces éléments peuvent varier d'une personne à une autre ! Il s'agit
 
 ## Comment résoudre le problème ?
 
-![](/img/blog/g-comme-reflexe-de-galant-7.jpg)
+![Enfant allongé sur un drap bleu, avec un nuage jaune triste et le titre « Pipi au lit »](/img/blog/g-comme-reflexe-de-galant-7.jpg)
 
 #### L'énurésie nocturne, kézako ?
 

@@ -3,6 +3,7 @@ title: "Réflexes archaïques en Alsace ?"
 date: 2022-01-09
 description: "Les Réflexes archaïques sont au coeur du cabinet de L'ABC des réflexes situé en centre Alsace, à Obernai. Cabinet spécialisé depuis 2018."
 cover: /img/blog/couvertures/alsace.jpg
+cover_alt: "Bretzels dans une assiette bleue, posée sur une table en bois bleu clair"
 tags:
   - "abc des réflexes"
   - "sandy stevens"
@@ -17,11 +18,11 @@ meta_title: "🥨 Réflexes archaïques en Alsace ?"
 ancienne_adresse: "réflexes-archaïques-en-alsace"
 ---
 
-![](/img/blog/reflexes-archaiques-en-alsace-1.jpg)
-![](/img/blog/reflexes-archaiques-en-alsace-2.jpg)
-![](/img/blog/reflexes-archaiques-en-alsace-3.jpg)
-![](/img/blog/reflexes-archaiques-en-alsace-4.jpg)
-![](/img/blog/reflexes-archaiques-en-alsace-5.jpg)
+![Téléphone affichant la recherche « Réflexes archaïques en Alsace ? » et la fiche du cabinet L'ABC des réflexes à Obernai](/img/blog/reflexes-archaiques-en-alsace-1.jpg)
+![Salle du cabinet avec fauteuils et table basse remplie de balles colorées, légende « Cabinet spécialisé en réflexes archaïques depuis 2018 »](/img/blog/reflexes-archaiques-en-alsace-2.jpg)
+![Coin bureau du cabinet avec tabourets en bois, légende « Découvrir et accéder à son plein potentiel grâce à l'intégration des réflexes archaïques »](/img/blog/reflexes-archaiques-en-alsace-3.jpg)
+![Cabinet avec chaises blanches et portemanteau, légende listant les spécialisations : apprentissages, blocages émotionnels, déséquilibres corporels](/img/blog/reflexes-archaiques-en-alsace-4.jpg)
+![Tableau aux éclaboussures de peinture colorées dans le cabinet, légende « Intégrer ses réflexes à tous les âges de la vie »](/img/blog/reflexes-archaiques-en-alsace-5.jpg)
 
 ## Bienvenue à L'ABC des réflexes à Obernai !
 

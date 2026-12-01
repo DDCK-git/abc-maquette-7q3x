@@ -3,6 +3,7 @@ title: "T comme Réflexe Tonique Labyrinthique"
 date: 2021-11-28
 description: "Un réflexe non intégré entraine difficultés d'apprentissage, démarche sur pointe de pieds, étourderie. -> réflexes archaïques en Alsace"
 cover: /img/blog/couvertures/tonique-labyrinthique.jpg
+cover_alt: "Tout-petit en polo rose à pois et jupe en tulle, assis les mains jointes"
 tags:
   - "abc des réflexes"
   - "réflexes archaïques alsace"
@@ -23,15 +24,15 @@ ancienne_adresse: "r-comme-réflexe-tonique-labyrinthique"
 
 ## 🟠 Portrait de Timéo, un petit garçon dont le RTL n'est pas intégré
 
-![](/img/blog/r-comme-reflexe-tonique-labyrinthique-1.jpg)
-![](/img/blog/r-comme-reflexe-tonique-labyrinthique-2.jpg)
-![](/img/blog/r-comme-reflexe-tonique-labyrinthique-3.jpg)
-![](/img/blog/r-comme-reflexe-tonique-labyrinthique-4.jpg)
-![](/img/blog/r-comme-reflexe-tonique-labyrinthique-5.jpg)
+![Diapositive illustrée : Sandy et un petit garçon avec un papillon ; elle présente Timéo, 8 ans, rencontré dans l'une de ses classes](/img/blog/r-comme-reflexe-tonique-labyrinthique-1.jpg)
+![Diapositive illustrée : un garçon frappe dans un ballon ; Timéo se tient sur la pointe des pieds et a du mal à courir avec aisance](/img/blog/r-comme-reflexe-tonique-labyrinthique-2.jpg)
+![Diapositive illustrée : un garçon la main au menton, à côté d'un point d'interrogation ; Timéo est souvent perdu quand il faut se mettre au travail](/img/blog/r-comme-reflexe-tonique-labyrinthique-3.jpg)
+![Diapositive illustrée : un garçon, des livres et un cartable ; en classe, Timéo semble souvent fatigué et décroche](/img/blog/r-comme-reflexe-tonique-labyrinthique-4.jpg)
+![Diapositive illustrée : Sandy dessinée ; Timéo est maintenant au collège et Sandy évoque le réflexe tonique labyrinthique](/img/blog/r-comme-reflexe-tonique-labyrinthique-5.jpg)
 
 ## 🟠 Les indices d'un RTL non intégré :
 
-![](/img/blog/r-comme-reflexe-tonique-labyrinthique-6.jpg)
+![Liste orange « Un réflexe tonique labyrinthique actif » : organisation, retards, recopiage, assise en W, marche sur la pointe des pieds](/img/blog/r-comme-reflexe-tonique-labyrinthique-6.jpg)
 
 Pour évaluer si un réflexe est intégré ou non, des tests physiques doivent être effectués par un thérapeute certifié.
 
@@ -45,7 +46,7 @@ Attention, ces éléments peuvent varier d'une personne à une autre ! Il s'agit
 
 ## Qu'en penser ?
 
-![](/img/blog/r-comme-reflexe-tonique-labyrinthique-7.jpg)
+![Dessin d'une fillette assise en W devant un cube, avec le titre « L'assise en W »](/img/blog/r-comme-reflexe-tonique-labyrinthique-7.jpg)
 
 #### La position assise en W, kézako ?
 

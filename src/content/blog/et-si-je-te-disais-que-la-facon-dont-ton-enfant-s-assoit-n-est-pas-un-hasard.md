@@ -3,6 +3,7 @@ title: "Et si je te disais que la façon dont ton enfant s’assoit n’est pas 
 date: 2026-07-14
 description: "la façon dont ton enfant s’assoit n’est pas un hasard, je décode tout pour toi avec l'éclairage des réflexes archaïques"
 cover: /img/blog/couvertures/assis.jpg
+cover_alt: "Enfant assis à genoux sur une chaise devant son bureau, une flèche rose pointe ses jambes repliées"
 tags:
   - "réflexes archaïques alsace"
   - "difficultés d'apprentissage"
@@ -22,25 +23,25 @@ ancienne_adresse: "et-si-je-te-disais-que-la-façon-dont-ton-enfant-s-assoit-n-e
 
 ## 1 - Il glisse un pied ou deux sous ses fesses
 
-![](/img/blog/et-si-je-te-disais-que-la-facon-dont-ton-enfant-s-assoit-n-est-pas-un-hasard-1.jpg)
+![Enfant assis à genoux sur une chaise devant son bureau, une flèche rose pointe ses jambes repliées sous lui](/img/blog/et-si-je-te-disais-que-la-facon-dont-ton-enfant-s-assoit-n-est-pas-un-hasard-1.jpg)
 
 Son corps cherche des informations sensorielles supplémentaires pour se stabiliser. Cela peut pointer vers le réflexe tonique labyrinthique ou symétrique du cou.
 
 ## 2 - Il est complètement de travers, tête dans la main
 
-![](/img/blog/et-si-je-te-disais-que-la-facon-dont-ton-enfant-s-assoit-n-est-pas-un-hasard-2.jpg)
+![Fillette penchée sur son cahier, la tête appuyée sur la main, avec une flèche verte en spirale dessinée sur la table](/img/blog/et-si-je-te-disais-que-la-facon-dont-ton-enfant-s-assoit-n-est-pas-un-hasard-2.jpg)
 
 Sa tête et son corps ont du mal à travailler ensemble. C’est souvent lié au réflexe tonique asymétrique du cou - le même réflexe qui peut impacter l’écriture et la lecture.
 
 ## 3 - Il est avachi, replié sur lui-même
 
-![](/img/blog/et-si-je-te-disais-que-la-facon-dont-ton-enfant-s-assoit-n-est-pas-un-hasard-3.jpg)
+![Garçon à rayures assis en arrière sur sa chaise, les bras croisés, avec une flèche rose courbe vers le bas du dossier](/img/blog/et-si-je-te-disais-que-la-facon-dont-ton-enfant-s-assoit-n-est-pas-un-hasard-3.jpg)
 
 Son tonus musculaire peine à maintenir son corps droit. Le réflexe tonique labyrinthique est souvent en cause.
 
 ## 4 - Il s’assoit dos très loin du dossier, comme suspendu en avant
 
-![](/img/blog/et-si-je-te-disais-que-la-facon-dont-ton-enfant-s-assoit-n-est-pas-un-hasard-4.jpg)
+![Garçon qui écrit, très penché en avant sur son bureau, avec une flèche verte à double sens devant lui](/img/blog/et-si-je-te-disais-que-la-facon-dont-ton-enfant-s-assoit-n-est-pas-un-hasard-4.jpg)
 
 Son dos cherche à s’activer seul. C’est une piste vers le réflexe de Galant - qui touche aussi souvent la concentration et la vessie.
 

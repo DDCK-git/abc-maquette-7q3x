@@ -3,6 +3,7 @@ title: "Tout sur le mal des transports"
 date: 2024-02-26
 description: "Le mal des transports est une expérience désagréable que beaucoup d'entre nous ont connue à un moment donné. Que ce soit en voiture, en..."
 cover: /img/blog/couvertures/transports.jpg
+cover_alt: "Route sinueuse vue du ciel au milieu d'une forêt enneigée"
 tags:
   - "abc des réflexes"
   - "réflexes archaïques alsace"

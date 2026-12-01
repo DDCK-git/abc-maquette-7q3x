@@ -3,6 +3,7 @@ title: "P comme Procrastination et réflexes liés."
 date: 2022-05-29
 description: "La Procrastination est la tendance à remettre systématiquement au lendemain des actions. On n’arrive pas à se mettre au travail, on..."
 cover: /img/blog/couvertures/procrastination.jpg
+cover_alt: "Mot « PROCRASTINATION » visible sous un papier rose déchiré"
 tags:
   - "réflexes archaïques"
   - "alsace"
@@ -28,12 +29,12 @@ ancienne_adresse: "p-comme-procrastination-et-réflexes-liés"
 
 ## 🟡 La procrastination, ma bête noire pendant des années...
 
-![](/img/blog/p-comme-procrastination-et-reflexes-lies-1.jpg)
-![](/img/blog/p-comme-procrastination-et-reflexes-lies-2.jpg)
-![](/img/blog/p-comme-procrastination-et-reflexes-lies-3.jpg)
-![](/img/blog/p-comme-procrastination-et-reflexes-lies-4.jpg)
-![](/img/blog/p-comme-procrastination-et-reflexes-lies-5.jpg)
-![](/img/blog/p-comme-procrastination-et-reflexes-lies-6.jpg)
+![Diapositive illustrée : Sandy dessinée et un bandeau « La procrastination » ; elle explique que ce fut sa bête noire pendant des années](/img/blog/p-comme-procrastination-et-reflexes-lies-1.jpg)
+![Diapositive illustrée : une fillette aux bras croisés près d'une pile de livres ; enfant, Sandy ne voulait jamais se mettre à ses devoirs](/img/blog/p-comme-procrastination-et-reflexes-lies-2.jpg)
+![Diapositive illustrée : une personne courbée sous un gros sac, à côté d'un réveil ; Sandy faisait ses devoirs à la dernière minute](/img/blog/p-comme-procrastination-et-reflexes-lies-3.jpg)
+![Diapositive illustrée : Sandy dessinée qui jongle avec des balles turquoise ; étudiante, elle travaillait dans l'urgence](/img/blog/p-comme-procrastination-et-reflexes-lies-4.jpg)
+![Diapositive illustrée : Sandy dessinée devant un écran « 404 » ; adulte, elle oubliait ses démarches administratives](/img/blog/p-comme-procrastination-et-reflexes-lies-5.jpg)
+![Diapositive illustrée : Sandy dessinée ; en s'intéressant aux réflexes, elle découvre des liens avec sa tendance à procrastiner](/img/blog/p-comme-procrastination-et-reflexes-lies-6.jpg)
 
 ## 🟡 Les réflexes en lien avec la Procrastination
 

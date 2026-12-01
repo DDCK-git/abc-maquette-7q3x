@@ -3,6 +3,7 @@ title: "A comme réflexe d'Agrippement"
 date: 2022-02-27
 description: "Un réflexe d'agrippement actif peut entrainer des difficultés de motricité fine, d'écriture, pour découper, dessiner ou colorier."
 cover: /img/blog/couvertures/agrippement.jpg
+cover_alt: "Main d'un bébé qui serre le doigt d'un adulte"
 tags:
   - "abc des réflexes"
   - "réflexes archaïques alsace"
@@ -22,15 +23,15 @@ Les premières étapes de la dextérité manuelle commencent par la capacité d'
 
 ## 🟣 Portrait d'Armand, un petit garçon dont le réflexe d'Agrippement n'est pas intégré.
 
-![](/img/blog/a-comme-reflexe-d-agrippement-1.jpg)
-![](/img/blog/a-comme-reflexe-d-agrippement-2.jpg)
-![](/img/blog/a-comme-reflexe-d-agrippement-3.jpg)
-![](/img/blog/a-comme-reflexe-d-agrippement-4.jpg)
-![](/img/blog/a-comme-reflexe-d-agrippement-5.jpg)
+![Diapositive illustrée : un garçon tire la langue en écrivant au tableau ; Sandy raconte l'élève Armand, dans sa classe d'instit](/img/blog/a-comme-reflexe-d-agrippement-1.jpg)
+![Diapositive illustrée : une femme dessinée et un cœur brisé ; Armand souffre de ses grimaces et de son manque d'habileté](/img/blog/a-comme-reflexe-d-agrippement-2.jpg)
+![Diapositive illustrée : deux enfants dessinés, l'un colorie, l'autre écrit ; Armand déteste colorier, dessiner, écrire et découper](/img/blog/a-comme-reflexe-d-agrippement-3.jpg)
+![Diapositive illustrée : une femme dessinée et un bandeau « Do your best » ; l'écriture est un défi pour beaucoup d'élèves maladroits](/img/blog/a-comme-reflexe-d-agrippement-4.jpg)
+![Diapositive illustrée : une femme dessinée et une ampoule ; la piste du réflexe d'agrippement pour Armand](/img/blog/a-comme-reflexe-d-agrippement-5.jpg)
 
 ## 🟣 Les indices d'un réflexe d'Agrippement non intégré :
 
-![](/img/blog/a-comme-reflexe-d-agrippement-6.jpg)
+![Liste rose « Réflexe d'Agrippement » : contrôle du tonus de la main, pression sur le stylo, écriture, lacets, couverts, dextérité](/img/blog/a-comme-reflexe-d-agrippement-6.jpg)
 
 *Conséquences possibles d'un réflexe d'Agrippement actif*
 

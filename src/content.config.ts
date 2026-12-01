@@ -10,6 +10,8 @@ const blog = defineCollection({
     date: z.coerce.date(),
     description: z.string().optional().default(''),
     cover: z.string().optional(),
+    // description de l'image de couverture (texte alternatif de l'image et du partage)
+    cover_alt: z.string().optional(),
     tags: z.array(z.string()).optional().default([]),
     // titre et description pour Google, s'ils diffèrent du titre et du résumé affichés
     // un brouillon n'apparaît pas sur le site

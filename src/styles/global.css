@@ -189,6 +189,12 @@ footer .legal a{display:inline;padding:0}
 /* pages intérieures */
 .page-hero{padding:64px 0 56px;background:var(--aqua)}
 .page-hero .lead{margin-top:18px;max-width:720px}
+.ph-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.ph-grid h1{font-size:clamp(30px,3.4vw,44px)}
+.ph-more{margin-top:14px;max-width:640px;color:var(--ink-2)}
+.ph-card{border:none;box-shadow:var(--shadow-md)}
+.ph-card p{color:var(--ink);font-weight:600}
+@media (max-width:900px){.ph-grid{grid-template-columns:minmax(0,1fr);gap:32px}}
 .cal{background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:28px}
 .cal h3{margin-bottom:4px}
 .cal li{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}

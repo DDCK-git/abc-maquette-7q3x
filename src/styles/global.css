@@ -327,8 +327,8 @@ ol.mods .mod b{font-size:15.5px}
 @media (max-width:520px){ol.mods{grid-template-columns:minmax(0,1fr)}}
 ol.mods li{display:flex}
 ol.mods li .mod{flex:1}
-.mod-extra{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,4fr);gap:32px;align-items:center;margin-top:48px;padding-top:40px;border-top:1px solid var(--line)}
-@media (max-width:900px){.mod-extra{grid-template-columns:minmax(0,1fr);gap:20px}.mod-extra .stack{order:-1}}
+.mod-extra{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,1fr);gap:32px;align-items:center;margin-top:48px;padding-top:40px;border-top:1px solid var(--line)}
+@media (max-width:900px){.mod-extra{grid-template-columns:minmax(0,1fr);gap:20px}.mod-extra .mod{max-width:260px}}
 
 .path{list-style:none;padding:0;margin:0 0 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .path li{display:flex;gap:16px;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:24px}

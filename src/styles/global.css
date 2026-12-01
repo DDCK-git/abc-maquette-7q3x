@@ -114,7 +114,8 @@ section{padding:88px 0}
 /* Sandy */
 .about{display:grid;grid-template-columns:200px minmax(0,1fr);gap:48px;align-items:center}
 .portrait{position:relative;max-width:200px}
-.portrait img{position:relative;width:100%}
+.portrait img{position:relative;width:100%;aspect-ratio:1;border-radius:50%;object-fit:cover}
+.portrait::before{display:none}
 .portrait::before{content:"";position:absolute;inset:4% -6% -4% 10%;background:var(--sun);border-radius:58% 42% 55% 45%/52% 48% 52% 48%;opacity:.6;transform:rotate(-8deg)}
 .about p+p{margin-top:14px}
 

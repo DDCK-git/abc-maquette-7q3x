@@ -280,5 +280,5 @@ footer .legal a{display:inline;padding:0}
   .prose p:has(> img + img){grid-template-columns:minmax(0,1fr)}
 }
 
-.chev a{color:inherit;text-decoration-color:var(--rose);text-decoration-thickness:2px;text-underline-offset:3px}
-.chev a:hover{text-decoration-color:var(--ink)}
+.chev a,.about p a{color:inherit;text-decoration-color:var(--rose);text-decoration-thickness:2px;text-underline-offset:3px}
+.chev a:hover,.about p a:hover{text-decoration-color:var(--ink)}

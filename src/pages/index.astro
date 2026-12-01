@@ -105,10 +105,40 @@ const faqLd = {
   </div>
 </section>
 
-<section class="aqua">
+<section class="white" id="avis">
   <div class="wrap">
-    <figure class="quote"><span class="mark" aria-hidden="true">“</span><blockquote>Très bonne professionnelle. Elle « dénoue » les difficultés je trouve. Je recommande sans réserve !</blockquote><figcaption>Wanda W.</figcaption></figure>
+    <div class="head"><h2>Les familles en parlent mieux que moi</h2></div>
+    <div class="avis" role="region" aria-label="Avis Google">
+      <button type="button" class="avis-btn prev" aria-label="Avis précédent" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <ul class="avis-track">
+        <li><figure class="avis-card"><span class="stars" role="img" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>Nous avons fait appel à cette praticienne en réflexes archaïques pour accompagner nos enfants face à des difficultés de sommeil et des problèmes d’énurésie diurne. Et quel bonheur de pouvoir dire aujourd’hui que les problèmes sont résolus !</blockquote><figcaption>Noémi W., avis Google, il y a un mois</figcaption></figure></li>
+        <li><figure class="avis-card"><span class="stars" role="img" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>Nous avons eu le plaisir de rencontrer Marjorie pour les difficultés d’endormissement de notre fille de 8 ans. […] Merci Marjorie, vous nous avez sauvé nos soirées et surtout notre fille a retrouvé de la sérénité au moment du coucher !</blockquote><figcaption>Célia H., avis Google sur Marjorie, il y a 5 mois</figcaption></figure></li>
+        <li><figure class="avis-card"><span class="stars" role="img" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>Nous avons consulté Sandy pour un problème de mutisme sélectif chez notre enfant, pour lequel nous ne voyions pas d'évolution malgré les multiples consultations effectuées par ailleurs. […] jusqu'à permettre à notre enfant de débloquer la parole et parler à sa professeur des écoles, chose que nous pensions hors d'atteinte.</blockquote><figcaption>Christian J., avis Google, il y a 2 ans</figcaption></figure></li>
+        <li><figure class="avis-card"><span class="stars" role="img" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>Notre enfant a incroyablement évolué, il s'habille et supporte mieux ses vêtements, il sait désormais trouver son équilibre, il a enfin des interactions avec le monde extérieur et prend confiance en lui, mais surtout il gère de mieux en mieux ses émotions.</blockquote><figcaption>Marie S., avis Google, il y a 4 ans</figcaption></figure></li>
+        <li><figure class="avis-card"><span class="stars" role="img" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>Nous y avons été pour mon enfant qui avait des difficultés en mathématiques à l école, et un manque de concentration et de confiance en soi. Quelques séances ont suffit pour aider à améliorer/ résoudre les problèmes.</blockquote><figcaption>Elodie B., avis Google, il y a un an</figcaption></figure></li>
+        <li><figure class="avis-card"><span class="stars" role="img" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>Je suis allée consulter Sandy pour […] un "mal des transports" qui me pourrissait littéralement la vie alors que j'adorrrr voyager […] Mon dernier voyage marqué d'une traversée en bateau fut juste incroyable. Pas une seule nausée !!!</blockquote><figcaption>Mymy V., avis Google, il y a 2 ans</figcaption></figure></li>
+      </ul>
+      <button type="button" class="avis-btn next" aria-label="Avis suivant" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <p class="avis-note"><strong>5,0 sur Google, 61 avis</strong> <a class="more" href="https://maps.google.com/?cid=8264961914114104209" target="_blank" rel="noopener">Lire les 61 avis sur Google</a></p>
   </div>
+  <script is:inline>
+    (function () {
+      var box = document.querySelector('#avis .avis');
+      if (!box) return;
+      var track = box.querySelector('.avis-track');
+      var prev = box.querySelector('.prev'), next = box.querySelector('.next');
+      function step(dir) {
+        var card = track.querySelector('li');
+        var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        track.scrollBy({ left: dir * (card.getBoundingClientRect().width + gap), behavior: reduce ? 'auto' : 'smooth' });
+      }
+      prev.addEventListener('click', function () { step(-1); });
+      next.addEventListener('click', function () { step(1); });
+      prev.hidden = false; next.hidden = false;
+    })();
+  </script>
 </section>
 
 <section class="aqua" id="formations">

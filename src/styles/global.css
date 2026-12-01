@@ -294,3 +294,20 @@ footer .legal a{display:inline;padding:0}
 .chev a:hover{text-decoration-color:var(--pink)}
 .about p a,.colleague p a{color:inherit;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:3px}
 .about p a:hover,.colleague p a:hover{text-decoration-color:var(--ink)}
+
+/* Avis Google : carrousel */
+.avis{position:relative;margin-top:36px}
+.avis-track{list-style:none;margin:0;padding:8px 6px 40px;margin-bottom:-22px;display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:6px;-webkit-overflow-scrolling:touch}
+.avis-track>li{flex:0 0 calc((100% - 48px)/3);scroll-snap-align:start;display:flex}
+.avis-card{margin:0;display:flex;flex-direction:column;width:100%;padding:28px;background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-md)}
+.avis-card .stars{color:var(--coral);font-size:20px;letter-spacing:2px;line-height:1}
+.avis-card blockquote{margin:16px 0 0;font-size:16px;line-height:1.6;color:var(--ink)}
+.avis-card figcaption{margin-top:auto;padding-top:18px;font-size:14px;color:var(--ink-2)}
+.avis-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:2;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;padding:0;border-radius:50%;border:2px solid var(--ink);background:var(--white);color:var(--ink);cursor:pointer;box-shadow:var(--shadow-sm)}
+.avis-btn[hidden]{display:none}
+.avis-btn:hover{background:var(--aqua)}
+.avis-btn.prev{left:-24px} .avis-btn.next{right:-24px}
+.avis-note{margin:28px 0 0;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:center;text-align:center}
+@media (max-width:1180px){.avis-btn.prev{left:-8px}.avis-btn.next{right:-8px}}
+@media (max-width:900px){.avis-track>li{flex-basis:calc((100% - 24px)/2)}}
+@media (max-width:600px){.avis-track{gap:16px}.avis-track>li{flex-basis:85%}.avis-card{padding:22px}.avis-btn{top:auto;bottom:-6px;transform:none}.avis-btn.prev{left:auto;right:64px}.avis-btn.next{right:8px}.avis-note{margin-top:64px}}

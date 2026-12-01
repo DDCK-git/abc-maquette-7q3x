@@ -43,6 +43,7 @@ p,li{text-wrap:pretty}
 .narrow{max-width:760px}
 section{padding:88px 0}
 .aqua{background:var(--aqua)} .white{background:var(--white)}
+.rose{background:var(--btn)} .rose .card{border-color:transparent}
 .lead{font-size:19px;line-height:1.6;color:var(--ink-2)}
 .muted{color:var(--ink-2)}
 .head{display:flex;flex-direction:column;gap:14px;max-width:780px;margin-bottom:44px}

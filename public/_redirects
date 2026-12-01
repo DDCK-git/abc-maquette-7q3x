@@ -4,3 +4,4 @@
 /blog/tags/*                          /blog                301
 /blog/categories/*                    /blog                301
 /blog/page/*                          /blog                301
+/sitemap.xml /sitemap-index.xml 301

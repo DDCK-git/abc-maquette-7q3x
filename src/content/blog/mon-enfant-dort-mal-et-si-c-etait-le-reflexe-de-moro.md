@@ -95,6 +95,6 @@ Non. Elle t'aide à repérer des signes, mais pour savoir si un réflexe est int
 
 Ces mouvements sont doux et sans risque. Fais-les un par un, en douceur, jamais en force. Si ton enfant montre un inconfort, on arrête et on observe.
 
-🌿 Sandy, praticienne & formatrice en réflexes archaïques  
+🌿 Sandy, praticienne et formatrice en réflexes archaïques  
 Maman de 2 garçons neuroatypiques, ex instit  
 📍 Obernai / Strasbourg

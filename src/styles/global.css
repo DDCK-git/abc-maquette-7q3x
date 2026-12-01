@@ -282,5 +282,5 @@ footer .legal a{display:inline;padding:0}
 
 .chev a{color:inherit;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:3px}
 .chev a:hover{text-decoration-color:var(--pink)}
-.about p a{color:inherit;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:3px}
-.about p a:hover{text-decoration-color:var(--ink)}
+.about p a,.colleague p a{color:inherit;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:3px}
+.about p a:hover,.colleague p a:hover{text-decoration-color:var(--ink)}

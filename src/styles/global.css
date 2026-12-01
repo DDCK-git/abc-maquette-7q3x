@@ -311,3 +311,5 @@ footer .legal a{display:inline;padding:0}
 @media (max-width:1180px){.avis-btn.prev{left:-8px}.avis-btn.next{right:-8px}}
 @media (max-width:900px){.avis-track>li{flex-basis:calc((100% - 24px)/2)}}
 @media (max-width:600px){.avis-track{gap:16px}.avis-track>li{flex-basis:85%}.avis-card{padding:22px}.avis-btn{top:auto;bottom:-6px;transform:none}.avis-btn.prev{left:auto;right:64px}.avis-btn.next{right:8px}.avis-note{margin-top:64px}}
+
+.insta-link{font-size:17px}

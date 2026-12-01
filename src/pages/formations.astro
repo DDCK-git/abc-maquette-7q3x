@@ -24,12 +24,12 @@ const indigo = [
   ['indigo', 'Toulouse', 'du 12 au 13 juin 2027', '2027-06-13'],
 ];
 const modules = [
-  ['rouge', 'Rouge', "J'intègre le mouvement dans ma vie"],
-  ['orange', 'Orange', "Je m'équilibre en toute situation"],
-  ['jaune', 'Jaune', 'Je me prépare à re-naître'],
-  ['vert', 'Vert', 'Je prends soin de ma ré-flexibilité'],
-  ['violet', 'Violet', 'Je deviens praticien spécialisé en Arc-en-flex'],
-  ['indigo', 'Indigo', 'Je décode le corps pour mieux accompagner'],
+  ['rouge', 'Rouge', "J'intègre le mouvement dans ma vie", 'Module de base'],
+  ['orange', 'Orange', "Je m'équilibre en toute situation", 'Module complémentaire'],
+  ['jaune', 'Jaune', 'Je me prépare à re-naître', 'Module complémentaire'],
+  ['vert', 'Vert', 'Je prends soin de ma ré-flexibilité', 'Module complémentaire'],
+  ['violet', 'Violet', 'Je deviens praticien spécialisé en Arc-en-flex', 'Module de certification'],
+  ['indigo', 'Indigo', 'Je décode le corps pour mieux accompagner', 'Module complémentaire'],
 ];
 const today = new Date().toISOString().slice(0, 10);
 const past = (end: string) => end < today;
@@ -87,7 +87,7 @@ const course = {
           <ul>{indigo.map(([c, n, d, end]) => <li class={past(end) ? 'past' : undefined}><i class={'dot m-' + c}></i><b>{n}</b><span>{d}</span>{past(end) && <em>terminé</em>}</li>)}</ul>
         </div>
       </div>
-      <div class="btns" style="margin-top:32px"><a class="btn" href={'mailto:' + EMAIL + '?subject=Je%20souhaite%20r%C3%A9server%20ma%20place%20en%20formation'}>Je réserve ma place</a><a class="btn ghost" href={'tel:' + TEL}><Fragment set:html={phone} />{TEL_AFFICHE}</a></div>
+      <div class="btns" style="margin-top:32px"><a class="btn" href="https://arc-en-flex.fr/insciption/" target="_blank" rel="noopener">Je réserve ma place sur le site Arc-en-Flex®</a><a class="btn ghost" href={'tel:' + TEL}><Fragment set:html={phone} />{TEL_AFFICHE}</a></div>
     </div>
   </section>
 
@@ -95,10 +95,10 @@ const course = {
     <div class="wrap">
       <div class="head"><h2>La formation avance module par module jusqu'à la certification</h2><p class="lead">L'objectif est de te rendre autonome, pertinent(e) et solide dans ta pratique.</p></div>
       <div class="mods">
-        {modules.map(([c, n, t]) => (
+        {modules.map(([c, n, t, k]) => (
           <a class="mod" href={'https://www.arc-en-flex.fr/module-' + c + '/'} target="_blank" rel="noopener">
             <img {...pic('/img/module-' + c + '.jpg')} alt="" loading="lazy">
-            <div><span><i class={'dot m-' + c}></i>Module {n}</span><b>{t}</b></div>
+            <div><small class="mod-kind">{k}</small><span><i class={'dot m-' + c}></i>Module {n}</span><b>{t}</b></div>
           </a>
         ))}
       </div>

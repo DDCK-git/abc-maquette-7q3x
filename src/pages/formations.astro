@@ -5,7 +5,6 @@ import { url, pic, TEL, TEL_AFFICHE, EMAIL, PROD_URL } from '../lib/site';
 // Dates des cursus : [couleur, nom, libellé, date de fin (AAAA-MM-JJ)]. Une date passée s'affiche « terminé » toute seule.
 const alsace = [
   ['rouge', 'Rouge', 'du 29 octobre au 1er novembre 2026', '2026-11-01'],
-  ['rouge', 'Rouge', 'du 7 au 10 décembre 2026', '2026-12-10'],
   ['orange', 'Orange', 'du 4 au 7 mars 2027', '2027-03-07'],
   ['jaune', 'Jaune', 'du 29 avril au 2 mai 2027', '2027-05-02'],
   ['vert', 'Vert', 'du 3 au 6 juillet 2027', '2027-07-06'],
@@ -18,6 +17,11 @@ const belgique = [
   ['jaune', 'Jaune', 'du 17 au 20 septembre 2027', '2027-09-20'],
   ['vert', 'Vert', 'du 3 au 6 décembre 2027', '2027-12-06'],
   ['violet', 'Violet', 'du 26 au 29 janvier 2028', '2028-01-29'],
+];
+const indigo = [
+  ['indigo', 'Nîmes', 'du 23 au 24 janvier 2027', '2027-01-24'],
+  ['indigo', 'Paris', 'du 17 au 18 avril 2027', '2027-04-18'],
+  ['indigo', 'Toulouse', 'du 12 au 13 juin 2027', '2027-06-13'],
 ];
 const modules = [
   ['rouge', 'Rouge', "J'intègre le mouvement dans ma vie"],
@@ -86,6 +90,9 @@ const course = {
         </div>
         <div class="cal"><h3>Promotion 2027-2028 en Belgique</h3><p class="muted" style="font-size:15px;margin-bottom:10px">À proximité de Bruxelles</p>
           <ul>{belgique.map(([c, n, d, end]) => <li class={past(end) ? 'past' : undefined}><i class={'dot m-' + c}></i><b>{n}</b><span>{d}</span>{past(end) && <em>terminé</em>}</li>)}</ul>
+        </div>
+        <div class="cal"><h3>Module Indigo « Je décode le corps pour mieux accompagner »</h3><p class="muted" style="font-size:15px;margin-bottom:10px">En France, dans trois villes</p>
+          <ul>{indigo.map(([c, n, d, end]) => <li class={past(end) ? 'past' : undefined}><i class={'dot m-' + c}></i><b>{n}</b><span>{d}</span>{past(end) && <em>terminé</em>}</li>)}</ul>
         </div>
       </div>
       <div class="btns" style="margin-top:32px"><a class="btn" href={'mailto:' + EMAIL + '?subject=Je%20souhaite%20r%C3%A9server%20ma%20place%20en%20formation'}>Je réserve ma place</a><a class="btn ghost" href={'tel:' + TEL}><Fragment set:html={phone} />{TEL_AFFICHE}</a></div>

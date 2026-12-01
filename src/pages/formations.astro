@@ -19,7 +19,7 @@ const belgique = [
   ['violet', 'Violet', 'du 26 au 29 janvier 2028', '2028-01-29'],
 ];
 const indigo = [
-  ['indigo', 'Nîmes', 'du 23 au 24 janvier 2027', '2027-01-24'],
+  ['indigo', 'Près de Nîmes', 'du 23 au 24 janvier 2027', '2027-01-24'],
   ['indigo', 'Paris', 'du 17 au 18 avril 2027', '2027-04-18'],
   ['indigo', 'Toulouse', 'du 12 au 13 juin 2027', '2027-06-13'],
 ];
@@ -85,7 +85,7 @@ const course = {
     <div class="wrap">
       <div class="head"><h2>Les groupes sont volontairement limités, alors pense à réserver ta place</h2></div>
       <div class="grid2">
-        <div class="cal"><h3>Promotion 2026-2027 en Alsace</h3><p class="muted" style="font-size:15px;margin-bottom:10px">À Obernai, à proximité de Strasbourg</p>
+        <div class="cal"><h3>Promotion 2026-2027 en Alsace</h3><p class="muted" style="font-size:15px;margin-bottom:10px">Près de Strasbourg</p>
           <ul>{alsace.map(([c, n, d, end]) => <li class={past(end) ? 'past' : undefined}><i class={'dot m-' + c}></i><b>{n}</b><span>{d}</span>{past(end) && <em>terminé</em>}</li>)}</ul>
         </div>
         <div class="cal"><h3>Promotion 2027-2028 en Belgique</h3><p class="muted" style="font-size:15px;margin-bottom:10px">À proximité de Bruxelles</p>

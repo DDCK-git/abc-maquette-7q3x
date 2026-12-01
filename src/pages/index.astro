@@ -132,7 +132,12 @@ const faqLd = {
         var card = track.querySelector('li');
         var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
         var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        track.scrollBy({ left: dir * (card.getBoundingClientRect().width + gap), behavior: reduce ? 'auto' : 'smooth' });
+        var behavior = reduce ? 'auto' : 'smooth';
+        var max = track.scrollWidth - track.clientWidth;
+        // au bout de la liste, on repart au début (et inversement) : le carrousel tourne en boucle
+        if (dir > 0 && track.scrollLeft >= max - 4) return track.scrollTo({ left: 0, behavior: behavior });
+        if (dir < 0 && track.scrollLeft <= 4) return track.scrollTo({ left: max, behavior: behavior });
+        track.scrollBy({ left: dir * (card.getBoundingClientRect().width + gap), behavior: behavior });
       }
       prev.addEventListener('click', function () { step(-1); });
       next.addEventListener('click', function () { step(1); });
@@ -148,9 +153,9 @@ const faqLd = {
       <h2>Je forme aussi les professionnels aux réflexes archaïques</h2>
       <p class="lead" style="margin:18px 0 22px">Je propose le cursus complet de certification praticien Arc-en-Flex®, du module de base jusqu'à la pratique professionnelle, en Alsace toute l'année et en Belgique à partir de 2027.</p>
       <ul class="dates">
-        <li><b>Module Indigo</b><span>du 23 au 24 janvier 2027 à Nîmes</span></li>
+        <li><b>Module Indigo</b><span>du 23 au 24 janvier 2027 près de Nîmes</span></li>
         <li><b>Module Rouge</b><span>du 12 au 15 février 2027 près de Bruxelles</span></li>
-        <li><b>Module Orange</b><span>du 4 au 7 mars 2027 à Obernai</span></li>
+        <li><b>Module Orange</b><span>du 4 au 7 mars 2027 près de Strasbourg</span></li>
       </ul>
       <div class="btns" style="margin-top:28px"><a class="btn" href={url('/formations')}>Voir toutes les dates</a></div>
     </div>

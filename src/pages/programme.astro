@@ -25,32 +25,32 @@ const etapes = [
 ];
 
 // Bonshommes animés : les mêmes que dans le programme
-const S = (b: string) => `<svg aria-hidden="true" width="72" height="72" viewBox="0 0 64 64" fill="none" stroke="#09371F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${b}</svg>`;
-const PK = ' stroke="#FC3C80" stroke-width="2.5"';
+const S = (b: string) => `<svg aria-hidden="true" width="72" height="72" viewBox="0 0 64 64" fill="none" stroke="#186532" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${b}</svg>`;
+const PK = ' stroke="#EB6A93" stroke-width="2.5"';
 const G = '<path d="M4 60h56" stroke-width="2.5"/>';
 const H = (x: number, y: number) => `<circle cx="${x}" cy="${y}" r="5.5" fill="#FFFFFF"/>`;
 const gestes = [
-  { nom: 'Le tournesol', c: '#FFF1CC', txt: 'Allongé sur le dos, ton enfant écarte bras et jambes en étoile, puis les ramène doucement au centre du corps, comme pour se faire un câlin à lui-même.',
+  { nom: 'Le tournesol', c: '#FBC9E8', txt: 'Allongé sur le dos, ton enfant écarte bras et jambes en étoile, puis les ramène doucement au centre du corps, comme pour se faire un câlin à lui-même.',
     svg: S(`<g class="fa">${H(32, 12)}<path d="M32 18v20M32 24L14 16M32 24l18-8M32 38L18 56M32 38l14 18"/><path d="M8 28q-4 7 0 14M56 28q4 7 0 14"${PK}/></g><g class="fb">${H(32, 14)}<path d="M32 20v18M32 25l-9 6 11 3M32 25l9 6-11 3M32 38l-5 10 4 8M32 38l5 10-4 8"/></g>`) },
-  { nom: 'Le koala', c: '#FFE6E0', txt: "Ton enfant est assis, tu places tes mains sous ses bras et tu le berces doucement d'un côté à l'autre, en gardant un contact stable et sécurisant.",
+  { nom: 'Le koala', c: '#D0E1A8', txt: "Ton enfant est assis, tu places tes mains sous ses bras et tu le berces doucement d'un côté à l'autre, en gardant un contact stable et sécurisant.",
     svg: S(`${G}<g class="rock">${H(32, 18)}<path d="M32 24v20M32 44l-12 8M32 44l12 8"/><path d="M21 30q-5 5 0 10M43 30q5 5 0 10"${PK}/></g><path d="M22 8c7-4 13-4 20 0M22 8l1 5M22 8l5-1M42 8l-1 5M42 8l-5-1"${PK}/>`) },
-  { nom: "L'enveloppement", c: '#FFE1EB', txt: 'Un câlin ferme et enveloppant, bras autour du corps, en respirant calmement avec lui. Tu peux aussi installer un plaid tout doux autour de ton enfant.',
+  { nom: "L'enveloppement", c: '#FBC9E8', txt: 'Un câlin ferme et enveloppant, bras autour du corps, en respirant calmement avec lui. Tu peux aussi installer un plaid tout doux autour de ton enfant.',
     svg: S(`${G}${H(32, 16)}<path d="M19 32q13-11 26 0v20q-13 6-26 0z" fill="#FFFFFF"/><path d="M19 36q13 8 26 0" stroke-width="2.5"/><g class="fa"><path d="M3 42h8M7 38l4 4-4 4M61 42h-8M57 38l-4 4 4 4"${PK}/></g><g class="fb"><path d="M8 42h8M12 38l4 4-4 4M56 42h-8M52 38l-4 4 4 4"${PK}/></g>`) },
-  { nom: 'Le bercement sur le ballon', c: '#D9F3F2', txt: "À plat ventre sur le ballon, un léger mouvement de balancement d'avant en arrière ou de rotation douce.",
+  { nom: 'Le bercement sur le ballon', c: '#D0E1A8', txt: "À plat ventre sur le ballon, un léger mouvement de balancement d'avant en arrière ou de rotation douce.",
     svg: S(`${G}<circle cx="32" cy="44" r="15" fill="#FFFFFF"/><g class="rock">${H(10, 23)}<path d="M16 26c10 1 26 0 38 8"/></g><path d="M22 9c7-4 13-4 20 0M22 9l1 5M22 9l5-1M42 9l-1 5M42 9l-5-1"${PK}/>`) },
-  { nom: 'Le poids doux', c: '#E3ECE7', txt: 'Allongé sur le ventre, tu fais rouler doucement une grosse peluche sur son dos, jamais sur la nuque ni la tête.',
+  { nom: 'Le poids doux', c: '#D0E1A8', txt: 'Allongé sur le ventre, tu fais rouler doucement une grosse peluche sur son dos, jamais sur la nuque ni la tête.',
     svg: S(`<path d="M4 56h56" stroke-width="2.5"/>${H(11, 45)}<path d="M18 49h38"/><g class="fa"><circle cx="30" cy="38" r="7" fill="#FFFFFF"/><circle cx="25" cy="31" r="2.5" fill="#FFFFFF"/><circle cx="35" cy="31" r="2.5" fill="#FFFFFF"/></g><g class="fb"><circle cx="46" cy="38" r="7" fill="#FFFFFF"/><circle cx="41" cy="31" r="2.5" fill="#FFFFFF"/><circle cx="51" cy="31" r="2.5" fill="#FFFFFF"/></g><path d="M30 20h16M42 16l4 4-4 4"${PK}/>`) },
 ];
 
 // Les parcours : promesse, sujet, réflexe (d'après le blog de Sandy) et dessin
 const parcours = [
-  { k: 'soir', c: '#D9F3F2', p: 'Une soirée apaisée', t: "Le soir", r: 'souvent le réflexe de Moro', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#09371F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 28v30M8 46h48v12"/><rect x="12" y="37" width="13" height="8" rx="4" fill="#FFFFFF"/><path d="M27 46c2-9 25-9 29 0"/><path d="M36 10h9l-9 11h9M51 5h6l-6 7h6" stroke="#FC3C80" stroke-width="2.5"/></svg>` },
-  { k: 'bouche', c: '#FFE1EB', p: "Un besoin de mâchouiller qui s'apaise", t: "La bouche", r: 'souvent les réflexes de la sphère orale', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#09371F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="26" cy="24" r="11" fill="#FFFFFF"/><path d="M22 22h.01M30 22h.01M26 35v21M26 42l11-5"/><path d="M34 29l20 7M54 36l4 1" stroke="#FC3C80" stroke-width="2.5"/></svg>` },
-  { k: 'devoirs', c: '#FFF1CC', p: 'Des devoirs sans cris ni colère', t: "Les devoirs", r: 'souvent les réflexes toniques du cou', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#09371F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="20" r="5.5" fill="#FFFFFF"/><path d="M18 26v18M18 44h12v14M18 32l16 6M32 40h26M54 40v18"/><path d="M34 38l7-10" stroke="#FC3C80" stroke-width="2.5"/></svg>` },
-  { k: 'bougeotte', c: '#FFE6E0', p: 'Un enfant qui arrive à se poser', t: "La bougeotte", r: 'souvent le réflexe de Galant', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#09371F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><g class="rock"><circle cx="32" cy="14" r="5.5" fill="#FFFFFF"/><path d="M32 20v18M32 26l-12-5M32 26l12 5M32 38l-8 16M32 38l9 15"/></g><path d="M11 18q-5 9 0 18M53 18q5 9 0 18" stroke="#FC3C80" stroke-width="2.5"/></svg>` },
-  { k: 'pipi', c: '#E3ECE7', p: 'Vers des nuits au sec', t: "Pipi au lit", r: 'souvent le réflexe de Galant', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#09371F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 28v30M8 46h48v12"/><rect x="12" y="37" width="13" height="8" rx="4" fill="#FFFFFF"/><path d="M27 46c2-9 25-9 29 0"/><path d="M44 6c4 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-7 7-13z" stroke="#FC3C80" stroke-width="2.5"/></svg>` },
-  { k: 'habillage', c: '#D9F3F2', p: 'Des matins plus cool', t: "L'habillage", r: 'souvent le réflexe de Galant', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#09371F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M23 12L9 21l6 10 7-4v27h20V27l7 4 6-10-14-9c-2 6-14 6-18 0z" fill="#FFFFFF"/><path d="M32 19v8" stroke="#FC3C80" stroke-width="2.5"/></svg>` },
-  { k: 'crises', c: '#FFE1EB', p: 'Moins de débordements', t: "Les crises", r: 'souvent le réflexe de Moro', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#09371F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="24" r="5.5" fill="#FFFFFF"/><path d="M32 30v16M32 34L20 26M32 34l12-8M32 46l-8 12M32 46l8 12"/><path d="M32 6v7M18 9l4 6M46 9l-4 6M10 22h7M47 22h7" stroke="#FC3C80" stroke-width="2.5"/></svg>` },
+  { k: 'soir', c: '#D0E1A8', p: 'Une soirée apaisée', t: "Le soir", r: 'souvent le réflexe de Moro', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#186532" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 28v30M8 46h48v12"/><rect x="12" y="37" width="13" height="8" rx="4" fill="#FFFFFF"/><path d="M27 46c2-9 25-9 29 0"/><path d="M36 10h9l-9 11h9M51 5h6l-6 7h6" stroke="#EB6A93" stroke-width="2.5"/></svg>` },
+  { k: 'bouche', c: '#FBC9E8', p: "Un besoin de mâchouiller qui s'apaise", t: "La bouche", r: 'souvent les réflexes de la sphère orale', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#186532" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="26" cy="24" r="11" fill="#FFFFFF"/><path d="M22 22h.01M30 22h.01M26 35v21M26 42l11-5"/><path d="M34 29l20 7M54 36l4 1" stroke="#EB6A93" stroke-width="2.5"/></svg>` },
+  { k: 'devoirs', c: '#D0E1A8', p: 'Des devoirs sans cris ni colère', t: "Les devoirs", r: 'souvent les réflexes toniques du cou', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#186532" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="20" r="5.5" fill="#FFFFFF"/><path d="M18 26v18M18 44h12v14M18 32l16 6M32 40h26M54 40v18"/><path d="M34 38l7-10" stroke="#EB6A93" stroke-width="2.5"/></svg>` },
+  { k: 'bougeotte', c: '#FBC9E8', p: 'Un enfant qui arrive à se poser', t: "La bougeotte", r: 'souvent le réflexe de Galant', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#186532" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><g class="rock"><circle cx="32" cy="14" r="5.5" fill="#FFFFFF"/><path d="M32 20v18M32 26l-12-5M32 26l12 5M32 38l-8 16M32 38l9 15"/></g><path d="M11 18q-5 9 0 18M53 18q5 9 0 18" stroke="#EB6A93" stroke-width="2.5"/></svg>` },
+  { k: 'pipi', c: '#FBC9E8', p: 'Vers des nuits au sec', t: "Pipi au lit", r: 'souvent le réflexe de Galant', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#186532" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 28v30M8 46h48v12"/><rect x="12" y="37" width="13" height="8" rx="4" fill="#FFFFFF"/><path d="M27 46c2-9 25-9 29 0"/><path d="M44 6c4 6 7 9 7 13a7 7 0 0 1-14 0c0-4 3-7 7-13z" stroke="#EB6A93" stroke-width="2.5"/></svg>` },
+  { k: 'habillage', c: '#D0E1A8', p: 'Des matins plus cool', t: "L'habillage", r: 'souvent le réflexe de Galant', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#186532" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M23 12L9 21l6 10 7-4v27h20V27l7 4 6-10-14-9c-2 6-14 6-18 0z" fill="#FFFFFF"/><path d="M32 19v8" stroke="#EB6A93" stroke-width="2.5"/></svg>` },
+  { k: 'crises', c: '#FBC9E8', p: 'Moins de débordements', t: "Les crises", r: 'souvent le réflexe de Moro', svg: `<svg aria-hidden="true" width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#186532" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="24" r="5.5" fill="#FFFFFF"/><path d="M32 30v16M32 34L20 26M32 34l12-8M32 46l-8 12M32 46l8 12"/><path d="M32 6v7M18 9l4 6M46 9l-4 6M10 22h7M47 22h7" stroke="#EB6A93" stroke-width="2.5"/></svg>` },
 ];
 
 // Sur la page, un seul geste est montré en entier ; les autres se découvrent dans le parcours
@@ -201,7 +201,7 @@ const jsonld = [
  * floor: fixed 7a, 26a, 48, 49a, 54, 63 · structural: printed (3, 44c, 58, 59, 77)
  * dismissed 80 · le tableau du soir est la récompense que l'enfant dévoile dans le programme, c'est le produit vendu et pas un dessin de décor
  * built: the project · redesign: polish · v2.0.0 */
-.lp-hero{padding:56px 0 72px;background:linear-gradient(180deg,var(--ivory) 0%,var(--aqua) 100%)}
+.lp-hero{padding:56px 0 72px;background:linear-gradient(180deg,var(--ivory) 0%,var(--lime) 100%)}
 .lp-hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}
 .lp-hero h1{font-size:clamp(32px,4vw,48px);text-wrap:balance}
 .lp-hero .lead{margin:20px 0 28px;max-width:600px}
@@ -243,7 +243,7 @@ const jsonld = [
 .lp-montant{font-size:64px;font-weight:800;line-height:1}
 .lp-inclus{margin:8px 0 12px}
 .lp-inclus li{margin:10px 0;font-size:16px}
-.lp-inclus li::before{color:var(--sun)}
+.lp-inclus li::before{color:var(--rose-l)}
 .lp-petit{font-size:13.5px;color:var(--on-dark-2)}
 .lp-faq details{border-bottom:1px solid var(--line);padding:16px 0}
 .lp-faq summary{font-weight:600;font-size:17px;cursor:pointer;list-style-position:inside}

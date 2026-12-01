@@ -5,7 +5,8 @@ description: "Tu te demandes pourquoi tu as tendance à dévier à la marche lor
 cover: /img/blog/couvertures/marche.jpg
 cover_alt: "Jambes de deux personnes qui marchent sur un chemin de pierre"
 tags: []
-meta_description: "Le RTAC est un réflexe qui peut entraver la motricité globale et te faire dévier quand tu marches ou quand tu conduis"
+meta_description: "Tu dévies quand tu marches en discutant avec un ami ? Le RTAC, un réflexe archaïque, peut gêner la motricité globale, à la marche comme au volant."
+meta_title: "RTAC : pourquoi ta marche dévie quand tu parles ?"
 ancienne_adresse: "marche-qui-dévie-et-rtac-comprendre-le-lien"
 ---
 
@@ -34,5 +35,3 @@ Si tu te reconnais dans ces situations, n'hésite pas à explorer l'intégration
 *nourrisson position RTAC*
 
 Crédit Photo : @osteodespetits
-
-<a class="btn" href="https://calendly.com/abcdesreflexes">Prendre rendez-vous</a>

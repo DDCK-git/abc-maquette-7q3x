@@ -20,6 +20,8 @@ tags:
   - "timidité"
   - "tsa"
   - "dépression"
+meta_title: "Réflexe de paralysie par la peur et gestion des émotions"
+meta_description: "Le réflexe de paralysie par la peur est le tout premier de nos réflexes. Découvre les indices d’un réflexe encore actif et son lien avec l’hypersensibilité."
 ancienne_adresse: "p-comme-réflexe-de-paralysie-par-la-peur"
 ---
 

@@ -1,8 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
-import { allPosts, url, pic, RDV, INSTA, BEHOLD_FEED_ID } from '../lib/site';
-const latest = (await allPosts()).slice(0, 3);
+import { allPosts, postPath, url, pic, RDV, INSTA, BEHOLD_FEED_ID } from '../lib/site';
+const posts = await allPosts();
+const latest = posts.slice(0, 3);
+// Adresse d'un article d'après le nom de son fichier (pastilles de la photo du haut)
+const lien = (id: string) => { const p = posts.find((x) => x.id === id); if (!p) throw new Error('Article introuvable : ' + id); return url(postPath(p)); };
 
 // Questions pratiques : uniquement des faits repris du site et de la page de réservation du cabinet
 const faq = [
@@ -18,7 +21,7 @@ const faqLd = {
   mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
 };
 ---
-<Base title="L'ABC des réflexes · Réflexes archaïques à Obernai, près de Strasbourg (Alsace)" description="Sandy Stevens, praticienne et formatrice en réflexes archaïques à Obernai : bilans et suivis pour les enfants, les adolescents et les adultes, à 25 minutes de Strasbourg." path="/" jsonld={[faqLd]}>
+<Base title="Réflexes archaïques à Obernai près de Strasbourg" description="Sandy Stevens reçoit enfants, ados et adultes en réflexes archaïques à Obernai, à 25 minutes de Strasbourg. Le bilan dure 90 minutes et se réserve en ligne." path="/" jsonld={[faqLd]}>
 <section class="hero">
   <div class="wrap">
     <div>
@@ -30,7 +33,7 @@ const faqLd = {
     </div>
     <div class="cover">
       <img {...pic('/img/cabinet.jpg')} fetchpriority="high" alt="Le cabinet de Sandy à Obernai, avec son fauteuil, ses affiches et son panier de balles">
-      <div class="tags"><span class="tag">Si ton enfant</span><span class="tag p">&gt; ne tient pas en place</span><span class="tag p">&gt; porte tout à la bouche</span><span class="tag p">&gt; dort mal</span></div>
+      <div class="tags"><span class="tag">Si ton enfant</span><a class="tag p" href={lien('reflexe-de-galant-pourquoi-mon-enfant-ne-tient-pas-en-place')}>&gt; ne tient pas en place</a><a class="tag p" href={lien('non-ce-n-est-pas-normal-que-ton-enfant-porte-tout-a-la-bouche')}>&gt; porte tout à la bouche</a><a class="tag p" href={lien('mon-enfant-dort-mal-et-si-c-etait-le-reflexe-de-moro')}>&gt; dort mal</a></div>
       <a class="handle" href={INSTA} target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>@sandy_abcdesreflexes</a>
     </div>
   </div>

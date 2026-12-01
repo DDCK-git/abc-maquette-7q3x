@@ -21,7 +21,8 @@ tags:
   - "pop it"
   - "anti stress"
   - "réflexe de babkin"
-meta_description: "5 jeux à faire avec un Pop it pour travaille en parallèle la motricité fine, la dextérité et le sens de la stratégie. Ces jeux ont un impact sur les réflexes d'agrippement et de Babkin."
+meta_description: "5 jeux malins à faire avec un Pop it pour travailler la motricité fine, la dextérité et la stratégie, en lien avec les réflexes d’agrippement et de Babkin."
+meta_title: "Pop it : 5 jeux malins pour la motricité fine de ton enfant"
 ancienne_adresse: "5-jeux-malins-à-faire-avec-un-pop-it"
 ---
 

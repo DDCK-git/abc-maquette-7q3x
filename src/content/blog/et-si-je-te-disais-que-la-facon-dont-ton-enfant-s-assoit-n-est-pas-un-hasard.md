@@ -16,8 +16,8 @@ tags:
   - "professeur des écoles"
   - "crises devoirs"
   - "astuces devoirs"
-meta_description: "la façon dont l'enfant s'asseoit est en lien avec des réflexes archaïques non intégrés"
-meta_title: "Et si je te disais que la façon dont ton enfant s’assoit est due à des réflexes archaïques"
+meta_description: "Un pied sous les fesses, de travers ou avachi : la façon dont ton enfant s’assoit n’est pas un hasard. Je décode 3 positions avec les réflexes archaïques."
+meta_title: "Position assise de l’enfant : ce que disent ses réflexes"
 ancienne_adresse: "et-si-je-te-disais-que-la-façon-dont-ton-enfant-s-assoit-n-est-pas-un-hasard"
 ---
 
@@ -51,4 +51,4 @@ Son dos cherche à s’activer seul. C’est une piste vers le réflexe de Galan
 
 Je propose des bilans et un suivi personnalisé pour aider les enfants à intégrer leurs réflexes archaïques.
 
-<a class="btn" href="https://perfactive.fr/l-abc-des-reflexes/book">Prendre rdv pour un BILAN</a>
+<a class="btn" href="https://perfactive.fr/l-abc-des-reflexes/info">Prendre rdv pour un BILAN</a>

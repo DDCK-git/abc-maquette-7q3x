@@ -87,6 +87,9 @@ section{padding:88px 0}
 .cover .tags{position:absolute;left:18px;right:18px;top:22px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
 .tag{background:var(--tag-bg);border-radius:12px;padding:10px 16px;font-weight:800;font-size:clamp(17px,2vw,22px);line-height:1.2;color:var(--ink)}
 .tag.p{color:var(--pink)}
+a.tag{text-decoration:none}
+@media (prefers-reduced-motion:no-preference){a.tag{transition:box-shadow .15s}}
+a.tag:hover{box-shadow:0 0 0 2px var(--pink)}
 .cover .handle{position:absolute;left:18px;bottom:18px;display:inline-flex;align-items:center;gap:8px;background:var(--handle-bg);color:var(--on-dark);border-radius:18px;padding:7px 14px;font-size:13px;font-weight:500;text-decoration:none}
 .blob{position:absolute;z-index:-1;border-radius:50%}
 

@@ -16,8 +16,8 @@ tags:
   - "devoirs enfant"
   - "difficultés devoirs"
   - "TDAH enfant"
-meta_description: "Découvrez comment un simple timer visuel peut apaiser le moment des devoirs, réduire l’opposition, favoriser la concentration et diminuer le stress chez l’enfant."
-meta_title: "🎒 L’enfer des devoirs : pourquoi ça dérape si vite ?"
+meta_description: "Quand l’heure des devoirs tourne aux cris, un simple timer visuel peut apaiser ce moment. Découvre pourquoi il aide ton enfant et comment l’utiliser."
+meta_title: "Devoirs : pourquoi ça dérape si vite avec ton enfant ?"
 ancienne_adresse: "l-enfer-des-devoirs-pourquoi-ça-dérape-si-vite"
 ---
 

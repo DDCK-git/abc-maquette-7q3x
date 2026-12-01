@@ -14,7 +14,8 @@ tags:
   - "obernai"
   - "posturologie"
   - "blocages émotionnels"
-meta_title: "🥨 Réflexes archaïques en Alsace ?"
+meta_title: "Réflexes archaïques en Alsace : le cabinet d’Obernai"
+meta_description: "Le cabinet de L’ABC des réflexes t’accueille depuis 2018 au centre de l’Alsace, à Obernai, à 25 minutes de Strasbourg. Enfants, ados et adultes y sont reçus."
 ancienne_adresse: "réflexes-archaïques-en-alsace"
 ---
 

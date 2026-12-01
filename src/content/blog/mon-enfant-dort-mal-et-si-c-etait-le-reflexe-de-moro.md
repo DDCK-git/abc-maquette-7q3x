@@ -14,6 +14,7 @@ tags:
   - "réflexe de Moro"
   - "hypersensibilité sensorielle"
 meta_description: "Le réflexe de Moro peut expliquer les réveils nocturnes et le sommeil agité de ton enfant. Découvre les signes à repérer et ce qui aide vraiment à mieux dormir."
+meta_title: "Réflexe de Moro et sommeil : pourquoi ton enfant dort mal"
 ancienne_adresse: "mon-enfant-dort-mal-et-si-c-était-le-réflexe-de-moro"
 ---
 
@@ -68,4 +69,4 @@ Ces mouvements sont un premier pas. Pour un travail complet et adapté à ton en
 
 Je propose des bilans et un suivi personnalisé pour aider les enfants à intégrer leurs réflexes archaïques.
 
-<a class="btn" href="https://perfactive.fr/l-abc-des-reflexes/book">Prendre rdv pour un BILAN</a>
+<a class="btn" href="https://perfactive.fr/l-abc-des-reflexes/info">Prendre rdv pour un BILAN</a>

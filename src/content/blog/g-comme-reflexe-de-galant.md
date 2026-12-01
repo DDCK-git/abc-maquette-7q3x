@@ -17,6 +17,8 @@ tags:
   - "impulsivité"
   - "énurésie"
   - "maladresse"
+meta_title: "Réflexe de Galant : à quoi le reconnaître chez ton enfant ?"
+meta_description: "Bougeotte, concentration difficile ou énurésie : découvre les indices d’un réflexe de Galant non intégré à travers le portrait de Gaëtan, un petit garçon."
 ancienne_adresse: "g-comme-réflexe-de-galant"
 ---
 

@@ -5,8 +5,8 @@ description: "Que ce soit les doigts, les cheveux, les vêtements ou des objets.
 cover: /img/blog/couvertures/tetine.jpg
 cover_alt: "Tétine bleue et jaune au premier plan, sur un fond flou aux couleurs pastel"
 tags: []
-meta_description: "Que ce soit les doigts, les cheveux, les vêtements ou des objets... porter des choses à la bouche après 3 ans révèle presque toujours la même chose : un besoin de stimulation proprioceptive pour apaiser le système nerveux, et des réflexes archaïques encore actifs (notamment autour de la sphère orale)."
-meta_title: "🙅‍♀️​ Non, ce n'est pas normal que ton enfant porte tout à la bouche 👄​"
+meta_description: "Ton enfant mordille ses doigts, ses stylos ou ses cheveux après 3 ans ? Ce n’est ni un caprice ni une fatalité. Je t’explique le lien avec ses réflexes."
+meta_title: "Ton enfant porte tout à la bouche : est-ce normal ?"
 ancienne_adresse: "non-ce-n-est-pas-normal-que-ton-enfant-porte-tout-à-la-bouche"
 ---
 
@@ -50,4 +50,4 @@ Tu n'es pas seule, et ce n'est ni de ta faute, ni de la sienne. C'est un mécani
 
 Je propose des bilans et un suivi personnalisé pour aider les enfants à intégrer leurs réflexes archaïques.
 
-<a class="btn" href="https://perfactive.fr/l-abc-des-reflexes/book">Prendre rdv pour un BILAN</a>
+<a class="btn" href="https://perfactive.fr/l-abc-des-reflexes/info">Prendre rdv pour un BILAN</a>

@@ -12,7 +12,8 @@ tags:
   - "sucer son pouce"
   - "tétine"
   - "réflexe de succion"
-meta_title: "Tout sur la tétine et/ou le pouce 👍"
+meta_title: "Tétine ou pouce : comment aider ton enfant à arrêter ?"
+meta_description: "Pourquoi ton enfant ne se détache-t-il pas de son pouce ou de sa tétine après 3 ans ? Je t’explique le réflexe de succion et je te donne 5 conseils."
 ancienne_adresse: "tout-sur-la-tétine-et-ou-le-pouce"
 ---
 

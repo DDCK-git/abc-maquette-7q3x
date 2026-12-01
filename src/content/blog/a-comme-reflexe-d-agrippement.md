@@ -14,6 +14,8 @@ tags:
   - "difficultés d'écriture"
   - "motricité fine"
   - "réflexe d'agrippement"
+meta_title: "Réflexe d’agrippement : quand écrire devient difficile"
+meta_description: "Un réflexe d’agrippement encore actif peut gêner ton enfant pour écrire, découper, dessiner ou colorier. Découvre les indices à repérer et le jeu du Pop-it."
 ancienne_adresse: "a-comme-réflexe-d-agrippement"
 ---
 

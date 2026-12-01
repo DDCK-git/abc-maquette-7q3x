@@ -16,7 +16,8 @@ tags:
   - "galant"
   - "concentration"
   - "impulsivité"
-meta_description: "Réflexe de Galant : découvrez pourquoi votre enfant ne tient pas en place et comment l’aider grâce aux réflexes archaïques."
+meta_description: "Ton enfant se tortille sur sa chaise et bouge sans arrêt ? Ce n’est peut-être pas un problème de comportement. Découvre le rôle du réflexe de Galant."
+meta_title: "Mon enfant ne tient pas en place : le réflexe de Galant"
 ancienne_adresse: "réflexe-de-galant-pourquoi-mon-enfant-ne-tient-pas-en-place"
 ---
 
@@ -106,4 +107,4 @@ Si ton enfant ne tient pas en place :
 
 Je propose des bilans et un suivi personnalisé pour aider les enfants à intégrer leurs réflexes archaïques.
 
-<a class="btn" href="https://perfactive.fr/l-abc-des-reflexes/book">Prendre rdv pour un BILAN</a>
+<a class="btn" href="https://perfactive.fr/l-abc-des-reflexes/info">Prendre rdv pour un BILAN</a>

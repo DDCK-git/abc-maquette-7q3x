@@ -5,6 +5,8 @@ description: "Soyez les bienvenus sur ce blog, c'est un peu chez moi ici, alors 
 cover: /img/blog/couvertures/parcours.jpg
 cover_alt: "Fillette de dos, masque et cape jaunes, qui montre ses biceps devant un fond turquoise"
 tags: []
+meta_title: "Mon parcours de praticienne en réflexes archaïques à Obernai"
+meta_description: "Je suis Sandy, ancienne maîtresse devenue praticienne en réflexes archaïques en 2018 à Obernai. Je te raconte mon parcours et ce qui m’a menée aux réflexes."
 ancienne_adresse: "gérez-votre-blog-depuis-votre-site-live"
 ---
 

@@ -17,6 +17,8 @@ tags:
   - "vertige"
   - "étourderie"
   - "décrochage scolaire"
+meta_title: "Réflexe tonique labyrinthique : les signes chez ton enfant"
+meta_description: "Marche sur la pointe des pieds, assise en W, étourderie : découvre les indices d’un réflexe tonique labyrinthique non intégré avec le portrait de Timéo."
 ancienne_adresse: "r-comme-réflexe-tonique-labyrinthique"
 ---
 

@@ -12,8 +12,8 @@ tags:
   - "mal des transports"
   - "réflexes archaïques obernai"
   - "réflexes primitifs"
-meta_description: "Se débarrasser du mal des transports à tout âge, c'est facile grâce à l'intégration des réflexes archaïques."
-meta_title: "Tout sur le mal des transports 🚗"
+meta_description: "Nausées en voiture, en bateau ou en avion ? Le mal des transports vient souvent d’un conflit entre les yeux et l’oreille interne. Découvre les réflexes en jeu."
+meta_title: "Mal des transports : quels réflexes sont en cause ?"
 ancienne_adresse: "tout-sur-le-mal-des-transports"
 ---
 
@@ -38,5 +38,3 @@ Heureusement, il existe des exercices et des techniques pour travailler sur vos 
 Par exemple, des exercices de mouvement rythmique peuvent aider à calmer le réflexe Moro, tandis que des exercices de rotation de la tête et du cou peuvent aider à réduire le réflexe tonique labyrinthique. Des exercices spécifiques de coordination des mouvements des yeux et de la tête peuvent également aider à atténuer les symptômes associés au réflexe de redressement de tête oculo labyrinthique.
 
 N'attends plus pour prendre rendez-vous et te débarrasser de ce handicap !
-
-<a class="btn" href="https://calendly.com/abcdesreflexes">Prendre rendez-vous</a>

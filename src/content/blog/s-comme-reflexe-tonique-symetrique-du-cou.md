@@ -18,6 +18,8 @@ tags:
   - "réflexe tonique symétrique du cou"
   - "étape motrice"
   - "4pattes"
+meta_title: "Réflexe tonique symétrique du cou et marche à 4 pattes"
+meta_description: "Le réflexe tonique symétrique du cou stimule la marche à 4 pattes, une étape motrice déterminante pour les apprentissages. Découvre 10 raisons de la favoriser."
 ancienne_adresse: "s-comme-réflexe-tonique-symétrique-du-cou"
 ---
 

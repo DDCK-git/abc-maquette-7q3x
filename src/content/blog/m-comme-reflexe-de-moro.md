@@ -22,6 +22,8 @@ tags:
   - "sommeil de bébé"
   - "gestion émotionnelle"
   - "sensibilité au bruit"
+meta_title: "Réflexe de Moro : à quoi le reconnaître chez ton enfant ?"
+meta_description: "Le réflexe de Moro est un mécanisme de survie. Découvre les indices d’un réflexe de Moro non intégré et son lien possible avec le sommeil et le stress."
 ancienne_adresse: "m-comme-réflexe-de-moro"
 ---
 

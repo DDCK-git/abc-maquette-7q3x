@@ -44,7 +44,7 @@ p,li{text-wrap:pretty}
 section{padding:88px 0}
 .aqua{background:var(--aqua)} .white{background:var(--white)}
 .rose{background:var(--btn)} .rose .card{border-color:transparent}
-.pale{background:var(--sun)} .pale .dates li{border-bottom-color:rgba(24,101,50,.22)}
+.aqua .dates li{border-bottom-color:rgba(24,101,50,.22)}
 .lead{font-size:19px;line-height:1.6;color:var(--ink-2)}
 .muted{color:var(--ink-2)}
 .head{display:flex;flex-direction:column;gap:14px;max-width:780px;margin-bottom:44px}
@@ -158,6 +158,12 @@ section{padding:88px 0}
 
 /* Instagram */
 .insta{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;background:var(--aqua);border-radius:var(--r-lg);padding:40px 44px}
+.insta-feed{list-style:none;margin:20px 0 0;padding:0 0 6px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.insta-feed[hidden]{display:none}
+.insta-feed li{margin:0}
+.insta-feed a{display:block;border-radius:var(--r-md);overflow:hidden;background:var(--line)}
+.insta-feed img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+@media (prefers-reduced-motion:no-preference){.insta-feed img{transition:opacity .2s}.insta-feed a:hover img{opacity:.88}}
 .insta h2{font-size:clamp(22px,2.4vw,28px);max-width:640px}
 
 /* contact */
@@ -238,6 +244,8 @@ footer .legal a{display:inline;padding:0}
   .post.big .t{font-size:21px}
   .portrait{max-width:280px;margin:0 auto}
   .insta{padding:28px 24px}
+  .insta-feed{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:10px}
+  .insta-feed li{flex:0 0 62%;scroll-snap-align:start}
   .colleague{grid-template-columns:minmax(0,1fr);gap:20px;padding:26px;margin-top:48px}
   .avatar{width:84px;height:84px;font-size:28px}
   .head{margin-bottom:32px}

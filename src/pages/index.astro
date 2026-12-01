@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
-import { allPosts, url, pic, RDV, INSTA } from '../lib/site';
+import { allPosts, url, pic, RDV, INSTA, BEHOLD_FEED_ID } from '../lib/site';
 const latest = (await allPosts()).slice(0, 3);
 
 // Questions pratiques : uniquement des faits repris du site et de la page de réservation du cabinet
@@ -111,7 +111,7 @@ const faqLd = {
   </div>
 </section>
 
-<section class="pale" id="formations">
+<section class="aqua" id="formations">
   <div class="wrap split">
     <div>
       
@@ -134,6 +134,38 @@ const faqLd = {
     <div class="posts">{latest.map((p) => <PostCard post={p} />)}</div>
     <p style="margin-top:32px"><a class="more" href={url('/blog')}>Lire tous les articles</a></p>
     <div class="insta" style="margin-top:64px"><h2>Je partage aussi des repères et des mouvements à tester à la maison sur Instagram</h2><a class="btn dark" href={INSTA} target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>@sandy_abcdesreflexes</a></div>
+    {BEHOLD_FEED_ID && (
+      <ul class="insta-feed" id="insta-feed" data-feed={BEHOLD_FEED_ID} aria-label="Dernières publications Instagram" hidden></ul>
+      <script is:inline>
+        (function () {
+          var ul = document.getElementById('insta-feed');
+          if (!ul || !ul.dataset.feed) return;
+          function go() {
+            fetch('https://feeds.behold.so/' + encodeURIComponent(ul.dataset.feed))
+              .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+              .then(function (d) {
+                var posts = (d && d.posts || []).slice(0, 6);
+                posts.forEach(function (p) {
+                  var img = (p.sizes && p.sizes.medium && p.sizes.medium.mediaUrl) || p.thumbnailUrl || p.mediaUrl;
+                  if (!p.permalink || !img) return;
+                  var cap = (p.prunedCaption || p.caption || '').replace(/\s+/g, ' ').trim();
+                  if (cap.length > 110) cap = cap.slice(0, 107).replace(/\s+\S*$/, '') + '…';
+                  var li = document.createElement('li');
+                  var a = document.createElement('a');
+                  a.href = p.permalink; a.target = '_blank'; a.rel = 'noopener';
+                  var im = document.createElement('img');
+                  im.src = img; im.alt = cap || 'Publication Instagram'; im.loading = 'lazy'; im.decoding = 'async';
+                  im.width = 400; im.height = 400;
+                  a.appendChild(im); li.appendChild(a); ul.appendChild(li);
+                });
+                if (ul.children.length) ul.hidden = false;
+              })
+              .catch(function () {});
+          }
+          if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+        })();
+      </script>
+    )}
   </div>
 </section>
 

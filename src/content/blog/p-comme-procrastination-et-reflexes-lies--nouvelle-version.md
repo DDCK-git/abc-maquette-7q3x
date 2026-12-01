@@ -33,7 +33,7 @@ Ado, j'attendais la dernière minute pour faire mes devoirs. Je croulais parfois
 
 Adulte, face à la multiplication de mes responsabilités, j'oubliais de faire mes démarches administratives dans les temps. Tout ce qui m'ennuyait était repoussé au maximum et très souvent oublié.
 
-Puis, lorsque je me suis intéressée aux réflexes, j'ai découvert les liens qui pouvaient exister entre certains d'entre eux et ma tendance à procrastiner.
+Puis, lorsque je me suis intéressée aux réflexes, j'ai découvert les liens qui pouvaient exister entre certains d'entre eux et ma tendance à procrastiner. Les réflexes de Landau, de radiation du nombril, d'enracinement et d'autres n'attendaient que moi pour changer de mindset.
 
 ![Diapositive illustrée : Sandy dessinée et un bandeau « La procrastination » ; elle explique que ce fut sa bête noire pendant des années](/img/blog/p-comme-procrastination-et-reflexes-lies-1.jpg)
 ![Diapositive illustrée : une fillette aux bras croisés près d'une pile de livres ; enfant, Sandy ne voulait jamais se mettre à ses devoirs](/img/blog/p-comme-procrastination-et-reflexes-lies-2.jpg)
@@ -74,11 +74,11 @@ L'échéance qui arrive peut totalement te figer. Le stress et la peur te submer
 
 Dès que tu y penses, tu sens la panique et l'angoisse monter en toi. Je détaille ce réflexe dans l'article [P comme réflexe de Paralysie par la Peur](/post/p-comme-réflexe-de-paralysie-par-la-peur).
 
-Si tu te retrouves dans au moins la moitié de ces descriptions, il se peut que certains réflexes soient actifs chez toi et te parasitent au quotidien.
+Si tu te retrouves dans au moins la moitié de ces descriptions, il se peut que certains réflexes soient actifs chez toi et te parasitent au quotidien. Alors n'hésite pas, prends contact avec un praticien certifié en réflexes archaïques : il pourra t'aider à dépasser tout cela !
 
 ## Que faire pour mettre fin à la procrastination ?
 
-Il existe des moyens de te remettre sur la bonne voie. Voici 7 astuces :
+Il existe des moyens de vaincre cette mauvaise habitude et de te remettre sur la bonne voie. Voici 7 astuces :
 
 1. Identifie la raison pour laquelle tu remets toujours les choses à plus tard. As-tu peur d'échouer ? N'as-tu tout simplement pas envie de faire ce que tu dois faire ? Une fois la cause trouvée, tu pourras mieux l'affronter.
 2. Fixe-toi des objectifs réalistes et motivants. Ils doivent être assez importants pour te donner envie d'agir, mais pas si difficiles à atteindre que tu risques de te décourager.

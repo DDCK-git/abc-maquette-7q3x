@@ -32,7 +32,7 @@ Un fidget peut occuper les mains quelques minutes, mais il ne règle rien sur le
 
 ## Que révèle ce besoin de tout mettre à la bouche ?
 
-**Ce comportement est souvent un signe de désorganisation sensorielle.** Face au stress, à la fatigue ou à des émotions vives, le système proprioceptif de l'enfant a besoin d'une stimulation forte pour apaiser son système nerveux.
+**Ce comportement est un signe de désorganisation sensorielle.** Face au stress, à la fatigue ou à des émotions vives, le système proprioceptif de l'enfant a besoin d'une stimulation forte pour apaiser son système nerveux.
 
 La bouche est l'une des zones les plus riches en récepteurs sensoriels. L'enfant s'y tourne naturellement pour trouver un apaisement, sans en avoir conscience.
 
@@ -55,7 +55,7 @@ Ce sont des solutions de transition, pas la solution de fond.
 
 ## Que faire ensuite pour travailler les réflexes ?
 
-En séance de réflexes archaïques, on identifie précisément quels réflexes sont encore actifs. On travaille ensuite avec des techniques ciblées : bercements spécifiques, stimulations tactiles et motrices adaptées. Une fois les réflexes intégrés, le besoin de porter des choses à la bouche peut s'estomper naturellement.
+En séance de réflexes archaïques, on identifie précisément quels réflexes sont encore actifs. On travaille ensuite avec des techniques ciblées : bercements spécifiques, stimulations tactiles et motrices adaptées. Une fois les réflexes intégrés, le besoin de porter des choses à la bouche s'estompe naturellement.
 
 Pendant le [bilan au cabinet d'Obernai](/#comment), je teste les réflexes de ton enfant à travers des mouvements simples, puis je te rédige un compte-rendu.
 

@@ -47,6 +47,8 @@ Véritable boule d'énergie, il ne marche pas, il court ! Il ne tient pas en pla
 
 Il n'arrive pas à rester assis, il peine à se concentrer et il se bagarre avec ses copains, donc il est très souvent puni. Ses parents se demandent s'il n'a pas un TDA/H. Gaëtan est un grand garçon mais il fait encore pipi au lit. Alors il n'ose pas aller dormir chez ses copains, et ses parents sont fatigués de changer les draps chaque nuit.
 
+Parmi les différents réflexes travaillés avec Gaëtan, c'est le réflexe de Galant qui a changé la donne. Adieu énurésie, beaucoup plus calme et posé, il a réussi à se faire des copains. En remodelant ce réflexe auprès d'un thérapeute certifié, on peut lever ses blocages et enfin accéder à son plein potentiel !
+
 ![Diapositive illustrée : un garçon court près d'un trampoline ; Sandy présente Gaëtan, « boule d'énergie » qui ne tient pas en place](/img/blog/g-comme-reflexe-de-galant-1.jpg)
 ![Diapositive illustrée : un garçon repousse deux cœurs ; Gaëtan ne supporte pas d'être câliné et joue trop brusquement](/img/blog/g-comme-reflexe-de-galant-2.jpg)
 ![Diapositive illustrée : un garçon devant une flaque ; Gaëtan a du mal à rester assis et à se concentrer, ses parents évoquent un TDA/H](/img/blog/g-comme-reflexe-de-galant-3.jpg)
@@ -71,7 +73,7 @@ Voici les éléments que l'on observe le plus souvent quand un réflexe de Galan
 
 La liste vient de la source Arc en Flex. Ces éléments peuvent varier d'une personne à une autre : il s'agit de conséquences éventuelles d'un réflexe de Galant non intégré.
 
-Ce réflexe est souvent actif en cas de TDA/H diagnostiqué ou suspecté.
+Ce réflexe est très souvent actif en cas de TDA/H diagnostiqué ou suspecté. Travailler ce réflexe peut aider la personne à mieux vivre son TDA/H.
 
 > Pour évaluer si un réflexe est intégré ou non, des tests physiques doivent être effectués par un praticien certifié.
 
@@ -98,10 +100,10 @@ Les causes peuvent être physiologiques, liées aux réflexes archaïques ou ém
 ### Quelles solutions et dans quel ordre ?
 
 1. En premier lieu, consulte un médecin pour traiter un éventuel blocage physiologique. Il pourra prescrire des examens poussés dans certains cas. Une séance de bilan chez un ostéopathe ou un chiropracteur permet de traiter ou d'écarter toute problématique dite « mécanique ».
-2. Dans un second temps, on cherche du côté des réflexes archaïques, qui sont la base de notre développement moteur et qui permettent de valider les différentes étapes d'un bon contrôle des sphincters. Différents réflexes sont testés et remodelés : ce sont eux qui peuvent déterminer l'accès à la propreté nocturne. On intègre d'éventuels réflexes actifs en effectuant des mouvements de maturation des réflexes pendant quelques semaines.
+2. Dans un second temps, on cherche du côté des réflexes archaïques, qui sont la base de notre développement moteur et qui permettent de valider les différentes étapes d'un bon contrôle des sphincters. Différents réflexes sont testés et remodelés : ce sont eux qui peuvent déterminer l'accès à la propreté nocturne. En intégrant d'éventuels réflexes actifs et en effectuant des mouvements de maturation des réflexes pendant quelques semaines, on peut rapidement voir des progrès.
 3. En complément, on s'occupe de la sphère émotionnelle en consultant chez un psychologue, un hypnothérapeute ou un kinésiologue si le blocage semble profond, voire inconscient.
 
-C'est ma façon de faire à L'ABC des réflexes : prendre en charge la personne dans son ensemble, tête, cœur et corps.
+C'est en prenant en charge la personne dans son ensemble (tête, cœur, corps) qu'on parvient à lever ce blocage ! C'est du moins ma façon de faire à L'ABC des réflexes.
 
 ## Que faire ensuite ?
 

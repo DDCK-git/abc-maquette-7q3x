@@ -35,7 +35,7 @@ Ce réflexe conditionne aussi le paramétrage de nos sens : le toucher, la vue, 
 
 ## Que se passe-t-il quand ce réflexe n'est pas intégré ?
 
-Lorsque le réflexe de Paralysie par la Peur ne parvient pas à s'intégrer, il peut parasiter l'ensemble des réflexes. Il nous plonge alors dans l'insécurité globale.
+Lorsque le réflexe de Paralysie par la Peur ne parvient pas à s'intégrer, il parasite l'ensemble des réflexes. Il nous plonge alors dans l'insécurité globale.
 
 ## Quels indices montrent que le réflexe de paralysie par la peur est encore actif ?
 
@@ -88,7 +88,7 @@ Je revois Peter de façon rapprochée et nous travaillons petit à petit, dans l
 
 ## Peut-on faire de son hypersensibilité un super pouvoir ?
 
-Chaque trait de caractère lié à l'hypersensibilité a son avantage. Un réflexe de paralysie par la peur intégré peut t'aider à en faire un super pouvoir.
+Chaque trait de caractère lié à l'hypersensibilité a son avantage. Faire de son hypersensibilité un super pouvoir ? Facile avec un réflexe de paralysie par la peur intégré !
 
 - **Tu es facilement angoissé(e).** L'inquiétude, l'anxiété, la peur sont des émotions que tu connais bien. Avec ton côté perfectionniste, tu traques les moindres traces de danger éventuel. L'avantage : ta prudence protège tes proches. Lâche un peu de leste quand tu sens que ça devient excessif.
 - **Tu te sens facilement épuisé(e).** L'intensité de tes émotions peut te fatiguer. Positives ou négatives, elles sont entières et changeantes, ce qui peut brasser beaucoup d'énergie. L'avantage : tu vis les choses à fond ! Veille à te ménager des moments de pause pour te ressourcer.
@@ -96,7 +96,7 @@ Chaque trait de caractère lié à l'hypersensibilité a son avantage. Un réfle
 - **Tu es une éponge émotionnelle.** Ta finesse sensorielle et ton empathie te permettent de comprendre les autres sans qu'ils s'expriment. Leurs mimiques, leur gestuelle sont des indices que tu décryptes. L'avantage : tu es hyperintuitif(ve) et tu peux conseiller les autres.
 - **Tu souffres d'un tas de maux.** En proie à un faible seuil de tolérance au stress, tu peux ressentir divers symptômes : maux de dos, migraines, troubles digestifs, insomnie. L'avantage : ton corps est ton meilleur allié pour te prévenir des signes avant-coureurs d'un burn-out. Écoute-le !
 
-Et côté réflexes alors ? Certains réflexes, quand ils sont encore actifs, peuvent entraver le bon équilibre cognitif, émotionnel et corporel. Travailler sur tes réflexes peut t'aider à mieux traverser les événements de la vie.
+Et côté réflexes alors ? Certains réflexes, quand ils sont encore actifs, peuvent entraver le bon équilibre cognitif, émotionnel et corporel. En travaillant sur tes réflexes, tu mets toutes les chances de ton côté pour mieux traverser les événements de la vie.
 
 ![Diapositive rose : deux traits de caractère, « Tu es facilement angoissé(e) » et « Tu te sens facilement épuisé(e) », avec un avantage pour chacun](/img/blog/p-comme-reflexe-de-paralysie-par-la-peur-7.jpg)
 ![Diapositive rose : « Tu as du mal à te décider » et « Tu es une éponge émotionnelle », avec un avantage pour chacun](/img/blog/p-comme-reflexe-de-paralysie-par-la-peur-8.jpg)

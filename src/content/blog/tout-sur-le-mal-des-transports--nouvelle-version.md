@@ -20,7 +20,7 @@ ancienne_adresse: "tout-sur-le-mal-des-transports"
 
 Le mal des transports est une expérience désagréable que beaucoup d'entre nous ont connue à un moment donné. En voiture, en avion, en train ou en bateau, les symptômes vont d'une légère nausée à des étourdissements graves, qui rendent le voyage difficile, voire insupportable.
 
-Le travail sur les réflexes archaïques peut être une piste à explorer.
+Mais savais-tu que le travail sur tes réflexes archaïques pourrait être la clé pour surmonter ce problème ?
 
 *Mon approche en réflexes ne se substitue pas à des traitements ou à des suivis médicaux.*
 
@@ -47,7 +47,7 @@ Ces réflexes peuvent perturber l'équilibre et la coordination sensorielle, ce 
 
 ## Que peut-on faire du côté des réflexes ?
 
-Il existe des exercices et des techniques pour travailler sur les réflexes archaïques et potentiellement réduire le mal des transports. Ces exercices visent généralement à intégrer les réflexes dans le système nerveux de manière plus adaptative. Tu peux ainsi mieux gérer les stimuli sensoriels qui déclenchent le mal des transports.
+Heureusement, il existe des exercices et des techniques pour travailler sur les réflexes archaïques et potentiellement réduire le mal des transports. Ces exercices visent généralement à réintégrer les réflexes dans le système nerveux de manière plus adaptative. Tu peux ainsi mieux gérer les stimuli sensoriels qui déclenchent le mal des transports.
 
 Par exemple :
 
@@ -59,7 +59,7 @@ Par exemple :
 
 Pour savoir quels réflexes sont en jeu chez toi, des tests sont nécessaires. Pendant le [bilan au cabinet d'Obernai](/#comment), je teste tes réflexes à travers des mouvements simples, puis je te rédige un compte-rendu.
 
-Tu peux prendre rendez-vous quand tu le souhaites.
+N'attends plus pour prendre rendez-vous et te débarrasser de ce handicap !
 
 ## Tu te poses peut-être encore ces questions
 

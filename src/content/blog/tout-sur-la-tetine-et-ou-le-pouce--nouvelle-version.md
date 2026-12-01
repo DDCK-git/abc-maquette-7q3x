@@ -43,7 +43,7 @@ Voici les raisons les plus courantes :
 
 - **L'habitude due à un réflexe de succion actif.** Cette habitude est souvent difficile à briser, surtout si elle dure depuis de nombreuses années. Elle est rattachée inconsciemment à tout un contexte émotionnel particulier : il s'agit d'une succion affective.
 - **Le stress.** Sucer son pouce ou sa tétine peut servir de réconfort ou de distraction en cas de stress ou d'anxiété. Cette habitude fait écho à un réflexe d'attachement qui pourrait être encore actif.
-- **La difficulté à contrôler les muscles de la bouche et de la langue.** La langue reste en position basse au repos, alors qu'elle devrait se plaquer vers le palais. Ce mauvais positionnement peut être responsable de dyspraxies et d'une respiration essentiellement buccale, qui peut entraîner des troubles ORL. Et c'est sans parler des troubles orthodontiques.
+- **La difficulté à contrôler les muscles de la bouche et de la langue.** La langue reste en position basse au repos, alors qu'elle devrait se plaquer vers le palais. Ce mauvais positionnement est responsable de dyspraxies et d'une respiration essentiellement buccale, qui peut entraîner des troubles ORL. Et c'est sans parler des troubles orthodontiques.
 - **La peur du changement.** Il est normal d'avoir peur de quitter une habitude réconfortante. Arrêter le pouce ou la tétine, c'est devenir grand : ce n'est pas forcément évident.
 
 ## Comment aider mon enfant à arrêter de sucer son pouce ?

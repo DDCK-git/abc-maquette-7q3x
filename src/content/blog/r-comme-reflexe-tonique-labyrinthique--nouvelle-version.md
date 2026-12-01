@@ -41,7 +41,7 @@ Quand je donne un exercice, tous ses camarades se mettent au travail, mais Timé
 
 En classe, Timéo semble souvent fatigué. Il décroche régulièrement et se réfugie dans ses pensées. Ses parents disent de lui que c'est un doux rêveur, qu'il est un peu paresseux, lent. Essaie de passer toute une journée sur la pointe des pieds : comment te sentirais-tu ?
 
-Timéo est maintenant au collège. Quand je repense à lui, je me dis que la piste de l'intégration des réflexes archaïques l'aurait aidé. Un RTL peut entraîner une partie de ces désagréments. En remodelant ce réflexe auprès d'un thérapeute certifié, on peut lever ses blocages et accéder à son plein potentiel.
+Timéo est maintenant au collège. Quand je repense à lui, je me dis que la piste de l'intégration des réflexes archaïques l'aurait aidé. Un RTL peut entraîner une partie de ces désagréments. En remodelant ce réflexe auprès d'un thérapeute certifié, on peut lever ses blocages et enfin accéder à son plein potentiel !
 
 ![Diapositive illustrée : Sandy et un petit garçon avec un papillon ; elle présente Timéo, 8 ans, rencontré dans l'une de ses classes](/img/blog/r-comme-reflexe-tonique-labyrinthique-1.jpg)
 ![Diapositive illustrée : un garçon frappe dans un ballon ; Timéo se tient sur la pointe des pieds et a du mal à courir avec aisance](/img/blog/r-comme-reflexe-tonique-labyrinthique-2.jpg)
@@ -95,11 +95,11 @@ Cette assise augmente la stabilité de l'enfant. Un RTL peut en effet parasiter 
 - Elle pourrait avoir un impact à long terme sur l'alignement de la jambe, du fémur en passant par le genou jusqu'à la hanche.
 - La souplesse de certains muscles des jambes peut être affectée.
 - L'équilibre peut être fragilisé à cause de cette stratégie de compensation.
-- La mobilité du tronc étant réduite, cela peut avoir des conséquences sur la motricité fine.
+- La mobilité du tronc étant réduite, cela va avoir des conséquences sur la motricité fine.
 
 ### Quelles solutions essayer ?
 
-En premier lieu, consulte un thérapeute en réflexes archaïques afin de contrôler la présence active ou non d'un RTL. Si le RTL est actif, il pourra procéder à son intégration, qui est peut-être à la base du problème.
+En premier lieu, consulte un thérapeute en réflexes archaïques afin de contrôler la présence active ou non d'un RTL. Si le RTL est actif, il pourra procéder à son intégration, qui est sûrement à la base du problème.
 
 Il s'agit ensuite de modifier une habitude. L'enfant a pris un pli : cette posture lui était confortable et rassurante jusqu'à présent. Voici quelques astuces :
 

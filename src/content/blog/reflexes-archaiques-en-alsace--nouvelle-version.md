@@ -40,7 +40,7 @@ Il me tenait à cœur d'en faire un lieu confortable et cosy, pour accueillir to
 
 ## Pour quelles difficultés consulter un praticien en réflexes archaïques ?
 
-Je me tiens à tes côtés pour t'aider à atteindre tes objectifs :
+Je me tiens à tes côtés pour te permettre d'atteindre tes objectifs :
 
 - face à des défis liés aux apprentissages ;
 - pour lever des blocages émotionnels ;

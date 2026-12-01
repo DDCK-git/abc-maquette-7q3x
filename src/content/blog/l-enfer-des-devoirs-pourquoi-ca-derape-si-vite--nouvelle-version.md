@@ -45,13 +45,13 @@ Résultat : le corps bascule en opposition ou en fuite (système nerveux en aler
 
 Le tonus postural, la fatigue de la journée, une posture instable ou des réflexes archaïques encore actifs peuvent rendre cette période encore plus difficile. Je décode les positions assises dans l'article [La position assise de ton enfant n'est pas un hasard](/post/et-si-je-te-disais-que-la-façon-dont-ton-enfant-s-assoit-n-est-pas-un-hasard).
 
-Pour ces enfants, le cerveau peut interpréter les devoirs comme une menace, pas comme une simple tâche.
+Bref : leur cerveau interprète les devoirs comme une menace, pas comme une simple tâche.
 
 ## Qu'est-ce qu'un timer visuel et à quoi sert-il ?
 
 ![Minuteur visuel bleu à cadran de 60 minutes, avec un arc-en-ciel qui montre le temps restant](/img/blog/l-enfer-des-devoirs-pourquoi-ca-derape-si-vite-1.jpg)
 
-Un timer visuel est un outil pédagogique qui rend visible le temps, ce que l'enfant ne parvient pas à conceptualiser.
+Un timer visuel est un outil pédagogique extrêmement puissant : il rend visible le temps, ce que l'enfant ne parvient pas à conceptualiser.
 
 Avec un timer, l'enfant :
 
@@ -59,16 +59,16 @@ Avec un timer, l'enfant :
 - sait quand ça finit ;
 - peut anticiper la durée ;
 - voit le temps s'écouler sous ses yeux ;
-- peut passer de « trop dur / trop long » à « c'est gérable ».
+- voit son cerveau passer de « trop dur / trop long » à « c'est gérable ».
 
 En quelques secondes, tu lui donnes ce que les consignes orales ne lui donnent jamais : un repère clair et sécurisant.
 
-## Pourquoi un timer visuel peut-il apaiser l'heure des devoirs ?
+## Pourquoi un timer visuel fonctionne-t-il si bien ?
 
-- Le stress peut diminuer. Le cerveau aime la prévisibilité, et savoir quand ça finit peut faire baisser l'anxiété.
-- L'opposition peut baisser. L'enfant ne lutte plus « à l'aveugle » et ne voit plus les devoirs comme un gouffre sans fin.
-- La concentration peut augmenter. Un cadre court et clair aide un cerveau à rester plus focalisé.
-- La charge mentale peut baisser pour tout le monde. Il y a moins de négociation, moins de conflit et moins de tension familiale.
+- Le stress diminue. Le cerveau aime la prévisibilité, et savoir quand ça finit = diminution immédiate de l'anxiété.
+- L'opposition baisse naturellement. L'enfant ne lutte plus « à l'aveugle » et ne voit plus les devoirs comme un gouffre sans fin.
+- La concentration augmente. Un cadre court et clair = un cerveau qui reste plus focalisé.
+- La charge mentale baisse pour tout le monde. Il y a moins de négociation, moins de conflit et moins de tension familiale.
 - Le timer crée une routine sécurisante. Le cerveau aime les routines : elles rassurent et apaisent.
 
 ## Comment utiliser le timer visuel pendant les devoirs ?
@@ -79,7 +79,7 @@ En quelques secondes, tu lui donnes ce que les consignes orales ne lui donnent j
 4. Félicite l'effort, pas le résultat : « Tu as tenu 10 minutes, bravo ! »
 5. Accorde une micro-pause quand il sonne. 2 à 3 minutes suffisent, puis on recommence un cycle.
 
-Ce système peut aussi servir pour le rangement, le brossage de dents, la préparation du cartable, les routines du matin et les transitions difficiles.
+Ce système fonctionne aussi pour le rangement, le brossage de dents, la préparation du cartable, les routines du matin et les transitions difficiles.
 
 ### Quel timer utiliser ?
 
@@ -97,13 +97,13 @@ Si les devoirs restent un moment explosif, il est possible qu'il y ait derrière
 - un stress important ;
 - ou des réflexes archaïques encore actifs.
 
-Un bilan des réflexes peut aider à comprendre ce qui se joue dans son corps. Pendant le [bilan au cabinet d'Obernai](/#comment), je teste les réflexes de ton enfant à travers des mouvements simples, puis je te rédige un compte-rendu.
+Un bilan des réflexes peut vraiment aider à comprendre ce qui se joue dans son corps, et à l'apaiser en profondeur. Pendant le [bilan au cabinet d'Obernai](/#comment), je teste les réflexes de ton enfant à travers des mouvements simples, puis je te rédige un compte-rendu.
 
 ## Tu te poses peut-être encore ces questions
 
 ### Un timer visuel suffit-il à calmer les devoirs ?
 
-Le timer n'est pas une baguette magique, mais il peut aider à réduire les crises, l'opposition, la fatigue, la charge mentale et la peur des devoirs. Il est simple, visuel et rassurant.
+Le timer n'est pas une baguette magique, mais c'est un outil d'une puissance incroyable pour réduire les crises, l'opposition, la fatigue, la charge mentale et la peur des devoirs. Simple, visuel, rassurant : le combo gagnant pour un soir plus serein.
 
 ### Combien de temps régler le timer au début ?
 

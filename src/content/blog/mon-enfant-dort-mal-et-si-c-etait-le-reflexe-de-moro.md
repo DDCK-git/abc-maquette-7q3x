@@ -53,7 +53,7 @@ Coche ce qui parle pour ton enfant :
 - Il réagit fort à la lumière, au toucher ou à d'autres stimulations sensorielles.
 - Il semble « sur ses gardes » même quand tout est calme.
 
-> 3 cases cochées ou plus ? Le réflexe de Moro est peut-être encore actif chez ton enfant. Cette grille t'aide à repérer des signes, mais pour savoir si un réflexe est intégré ou non, des tests physiques doivent être effectués par un thérapeute certifié.
+> 3 cases cochées ou plus ? Le réflexe de Moro est probablement encore actif chez ton enfant. Cette grille t'aide à repérer des signes, mais pour savoir si un réflexe est intégré ou non, des tests physiques doivent être effectués par un thérapeute certifié.
 
 ## Quels mouvements faire le soir quand mon enfant dort mal ?
 

@@ -60,6 +60,8 @@ Les nuits sont compliquées. Margot a du mal à s'endormir, elle se réveille fr
 
 À l'école, c'est loin d'être facile. Très sensible au bruit, elle sursaute pour un rien et se bouche très souvent les oreilles. Elle est épuisée après une journée de classe. En fin de journée, elle a très souvent des comportements excessifs : colère, besoin de décharger, excitabilité, intolérance à la frustration. Ce sont les montagnes russes émotionnelles !
 
+Parmi les différents réflexes intégrés avec Margot, le réflexe de Moro a permis de renforcer sa sécurité intérieure et de faire baisser son niveau de stress. En remodelant ce réflexe, on s'apaise, on souffle. En parvenant à prendre du recul, on peut enfin accéder à son plein potentiel !
+
 ![Diapositive illustrée : Sandy dessinée face à une fillette qui dit « No ! » ; les parents de Margot la décrivent toujours dans l'opposition](/img/blog/m-comme-reflexe-de-moro-1.jpg)
 ![Diapositive illustrée : une fillette marche les bras tendus sous la lune ; Margot s'endort difficilement, fait des cauchemars et a peur du noir](/img/blog/m-comme-reflexe-de-moro-2.jpg)
 ![Diapositive illustrée : une fillette se bouche les oreilles près d'un haut-parleur ; Margot est très sensible au bruit et épuisée après la classe](/img/blog/m-comme-reflexe-de-moro-3.jpg)

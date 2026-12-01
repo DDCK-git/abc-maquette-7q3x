@@ -54,7 +54,7 @@ Chaque fois que tu jettes un coup d'œil à droite ou à gauche, pour vérifier 
 
 Comprendre le lien entre la marche qui dévie et le RTAC peut ouvrir la voie à des solutions. Si tu te reconnais dans ces situations, tu peux explorer l'intégration des réflexes archaïques.
 
-Pour savoir si un réflexe est intégré ou non, des tests physiques doivent être effectués par un thérapeute certifié. Pendant le [bilan au cabinet d'Obernai](/#comment), je teste tes réflexes à travers des mouvements simples, puis je te rédige un compte-rendu. Ensemble, nous pouvons ensuite travailler sur ces difficultés.
+Pour savoir si un réflexe est intégré ou non, des tests physiques doivent être effectués par un thérapeute certifié. Pendant le [bilan au cabinet d'Obernai](/#comment), je teste tes réflexes à travers des mouvements simples, puis je te rédige un compte-rendu. Ensemble, nous pouvons ensuite travailler pour surmonter ces défis et retrouver une marche droite et surtout une conduite plus sûre !
 
 Chez l'enfant, le même réflexe peut se voir dans sa façon de s'asseoir : de travers, la tête dans la main. Je décode cette posture dans l'article [Et si je te disais que la façon dont ton enfant s'assoit n'est pas un hasard ?](/post/et-si-je-te-disais-que-la-façon-dont-ton-enfant-s-assoit-n-est-pas-un-hasard).
 

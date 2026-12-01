@@ -57,7 +57,7 @@ Son dos cherche à s'activer seul. C'est une piste vers le réflexe de Galant, q
 
 Je parle de ce réflexe dans l'article [G comme Réflexe de Galant](/post/g-comme-réflexe-de-galant).
 
-**Chaque posture est une information. Observer ton enfant, c'est déjà l'aider.**
+**Chaque posture est une information. Observer ton enfant, c'est déjà l'aider à aller mieux !**
 
 ## Que faire ensuite ?
 

@@ -62,7 +62,7 @@ Et les difficultés qui peuvent s'y associer :
 
 Quand le réflexe de Galant est encore actif, le système nerveux est constamment stimulé. Résultat : ton enfant bouge sans s'en rendre compte.
 
-Ce n'est pas volontaire. Ce n'est pas un manque d'effort.
+Ce n'est pas volontaire. Ce n'est pas un manque d'effort. C'est neurologique.
 
 Si c'est la façon dont il s'assoit qui t'interpelle, lis aussi [l'article sur la façon dont ton enfant s'assoit](/post/et-si-je-te-disais-que-la-façon-dont-ton-enfant-s-assoit-n-est-pas-un-hasard).
 

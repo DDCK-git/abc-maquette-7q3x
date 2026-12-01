@@ -38,6 +38,11 @@ const cabinet = {
   priceRange: '65 € - 95 €',
   address: { '@type': 'PostalAddress', streetAddress: '1 place des Fines Herbes', postalCode: '67210', addressLocality: 'Obernai', addressCountry: 'FR' },
   areaServed: ['Obernai', 'Strasbourg', 'Colmar'],
+  // horaires repris de la fiche Google de l'établissement (relevée le 2026-12-01)
+  openingHoursSpecification: [
+    { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Friday'], opens: '08:00', closes: '19:00' },
+    { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '09:00', closes: '17:00' },
+  ],
   founder: { '@type': 'Person', name: 'Sandy Stevens', jobTitle: 'Praticienne et formatrice en réflexes archaïques' },
   employee: [
     { '@type': 'Person', name: 'Sandy Stevens', jobTitle: 'Praticienne et formatrice en réflexes archaïques' },

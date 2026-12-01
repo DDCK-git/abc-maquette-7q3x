@@ -1,10 +1,7 @@
 ---
 title: Le réflexe de Moro peut perturber le sommeil de ton enfant
 date: 2026-07-26
-description: >-
-  Ton enfant se réveille en sursaut, fait souvent des cauchemars, te rejoint
-  dans ton lit car il n'arrive pas à se rendormir seul ? Repère les signes d'un
-  réflexe de Moro actif et teste 3 mouvements doux dès ce soir.
+description: "Ton enfant se réveille en sursaut, fait des cauchemars ou n'arrive pas à se rendormir seul ? Repère les signes du réflexe de Moro et teste 3 mouvements doux."
 cover: /img/blog/couvertures/moro-sommeil.jpg
 tags:
   - réflexe de Moro
@@ -16,14 +13,15 @@ tags:
   - hypersensibilité sensorielle
 brouillon: true
 meta_title: Le réflexe de Moro peut perturber le sommeil de ton enfant
-meta_description: >-
-  Ton enfant dort mal et se réveille en sursaut ? Le réflexe de Moro peut jouer
-  un rôle. Repère ses signes et teste 3 mouvements doux dès ce soir.
+meta_description: "Ton enfant dort mal, fait des cauchemars ou se réveille en sursaut ? Le réflexe de Moro peut jouer un rôle. Repère ses signes et teste 3 mouvements doux."
 ancienne_adresse: mon-enfant-dort-mal-et-si-c-était-le-réflexe-de-moro
 ---
+
 ![Un enfant caché sous sa couette, avec le titre « mon enfant dort mal : »](/img/blog/mon-enfant-dort-mal-et-si-c-etait-le-reflexe-de-moro-1.jpg)
 
-Ton enfant se réveille en sursaut, fait souvent des cauchemars, te rejoint dans ton lit car il n'arrive pas à se rendormir seul , sursaute au moindre bruit ? Ce n'est peut-être pas une question de rituel du soir, mais de réflexe de Moro resté actif.
+Ton enfant se réveille en sursaut ou fait souvent des cauchemars ? Il te rejoint dans ton lit parce qu'il n'arrive pas à se rendormir seul, ou il sursaute au moindre bruit ?
+
+Ce n'est peut-être pas une question de rituel du soir, mais de réflexe de Moro resté actif.
 
 Son système nerveux doit d'abord se sentir en sécurité avant que le sommeil puisse suivre. Dans ce mini-guide, tu trouveras :
 
@@ -46,6 +44,8 @@ Je détaille ce réflexe, ce qui le déclenche et son lien avec le sommeil dans 
 Coche ce qui parle pour ton enfant :
 
 - Il se réveille en sursaut, sans raison apparente.
+- Il fait souvent des cauchemars.
+- Il te rejoint dans ton lit parce qu'il n'arrive pas à se rendormir seul.
 - Il dort les bras en croix ou les poings serrés.
 - Il sursaute au moindre bruit, même léger.
 - Il a du mal à s'endormir seul et il a besoin d'être rassuré en continu.
@@ -94,6 +94,6 @@ Non. Elle t'aide à repérer des signes, mais pour savoir si un réflexe est int
 
 Ces mouvements sont doux et sans risque. Fais-les un par un, en douceur, jamais en force. Si ton enfant montre un inconfort, on arrête et on observe.
 
-🌿 Sandy, praticienne &amp; formatrice en réflexes archaïques  
+🌿 Sandy, praticienne & formatrice en réflexes archaïques  
 Maman de 2 garçons neuroatypiques, ex instit  
 📍 Obernai / Strasbourg

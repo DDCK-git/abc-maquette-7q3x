@@ -112,15 +112,15 @@ section{padding:88px 0}
 .chip.on{background:var(--ink);color:var(--on-dark)}
 
 /* Sandy */
-.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:center}
-.portrait{position:relative;max-width:400px}
+.about{display:grid;grid-template-columns:200px minmax(0,1fr);gap:48px;align-items:center}
+.portrait{position:relative;max-width:200px}
 .portrait img{position:relative;width:100%}
 .portrait::before{content:"";position:absolute;inset:4% -6% -4% 10%;background:var(--sun);border-radius:58% 42% 55% 45%/52% 48% 52% 48%;opacity:.6;transform:rotate(-8deg)}
 .about p+p{margin-top:14px}
 
 .colleague{display:grid;grid-template-columns:auto minmax(0,1fr);gap:36px;align-items:start;margin-top:72px;background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:40px}
 .colleague h2{font-size:clamp(22px,2.4vw,28px)}
-.avatar{width:120px;height:120px;border-radius:60px;object-fit:cover;background:var(--coral);color:var(--ink);font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center}
+.avatar{width:180px;height:180px;border-radius:90px;object-fit:cover;background:var(--coral);color:var(--ink);font-weight:700;font-size:38px;display:flex;align-items:center;justify-content:center}
 .todo{display:none !important}
 .apercu .todo{display:inline-block !important}
 .todo{margin-top:14px;border:2px dashed var(--coral);border-radius:var(--r-sm);padding:10px 16px;font-size:14.5px;color:var(--ink-2);display:inline-block}
@@ -242,12 +242,12 @@ footer .legal a{display:inline;padding:0}
   .post.big img{width:100%;min-height:0;aspect-ratio:16/10}
   .post.big div{padding:22px}
   .post.big .t{font-size:21px}
-  .portrait{max-width:280px;margin:0 auto}
+  .portrait{max-width:180px;margin:0 auto}
   .insta{padding:28px 24px}
   .insta-feed{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:10px}
   .insta-feed li{flex:0 0 62%;scroll-snap-align:start}
   .colleague{grid-template-columns:minmax(0,1fr);gap:20px;padding:26px;margin-top:48px}
-  .avatar{width:84px;height:84px;font-size:28px}
+  .avatar{width:160px;height:160px;border-radius:80px;font-size:28px}
   .head{margin-bottom:32px}
   .dates li{flex-wrap:wrap;gap:4px 12px}
   .end{padding:26px}

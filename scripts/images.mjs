@@ -9,7 +9,7 @@ import path from 'node:path';
 const SRC = 'public/img';
 const OUT = 'public/img-opt';
 // largeur maximale utile, selon l'endroit où l'image s'affiche
-const RULES = [[/^logo\./, 104], [/^sandy-avatar\./, 96], [/^sandy\./, 800], [/^cabinet\./, 880], [/^salle-formation\./, 1200], [/^module-/, 700]];
+const RULES = [[/^logo\./, 104], [/^sandy-avatar\./, 96], [/^marjorie\./, 240], [/^sandy\./, 800], [/^cabinet\./, 880], [/^salle-formation\./, 1200], [/^module-/, 700]];
 const maxWidth = (rel) => {
   const base = path.basename(rel);
   for (const [re, w] of RULES) if (re.test(base)) return w;

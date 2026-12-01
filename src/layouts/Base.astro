@@ -5,7 +5,7 @@ import '@fontsource/poppins/600.css';
 import '@fontsource/poppins/700.css';
 import '@fontsource/poppins/800.css';
 import '../styles/global.css';
-import { url, pic, RDV, INSTA, FACEBOOK, LINKEDIN, TEL, TEL_AFFICHE, EMAIL, SITE_NAME, PROD_URL, PREVIEW } from '../lib/site';
+import { url, pic, RDV, INSTA, TEL, TEL_AFFICHE, EMAIL, SITE_NAME, PROD_URL, PREVIEW } from '../lib/site';
 
 interface Props {
   title: string;
@@ -41,7 +41,7 @@ const cabinet = {
     { '@type': 'Person', name: 'Marjorie Ebel', jobTitle: 'Praticienne certifiée en réflexes archaïques' },
   ],
   potentialAction: { '@type': 'ReserveAction', target: RDV, name: 'Prendre rendez-vous' },
-  sameAs: [INSTA, FACEBOOK, LINKEDIN],
+  sameAs: [INSTA],
 };
 const nav = [
   ['/#consultations', 'Consultations', 'consultations'],
@@ -96,7 +96,7 @@ const nav = [
     <div style="max-width:320px"><b>L'ABC des réflexes</b>Sandy Stevens, praticienne et formatrice en réflexes archaïques à Obernai, à 25 minutes de Strasbourg et 40 minutes de Colmar.</div>
     <div><b>Le site</b><a href={url('/#consultations')}>Consultations</a><a href={url('/formations')}>Formations</a><a href={url('/blog')}>Blog</a><a href={url('/#contact')}>Contact</a></div>
     <div><b>Me joindre</b><a href={'tel:' + TEL}>{TEL_AFFICHE}</a><a href={'mailto:' + EMAIL}>{EMAIL}</a><a href={RDV} target="_blank" rel="noopener">Prendre rendez-vous en ligne</a></div>
-    <div><b>Me suivre</b><a href={INSTA} target="_blank" rel="noopener">Instagram</a><a href={FACEBOOK} target="_blank" rel="noopener">Facebook</a><a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a></div>
+    <div><b>Me suivre</b><a href={INSTA} target="_blank" rel="noopener">Instagram</a></div>
     <p class="legal"><span>© {new Date().getFullYear()} L'ABC des réflexes</span><a href={url('/mentions-legales')}>Mentions légales</a><a href={url('/politique-cookies')}>Cookies</a></p>
   </div>
 </footer>

@@ -13,7 +13,7 @@ export const GET: APIRoute = async () => {
 - Téléphone : ${TEL_AFFICHE} · E-mail : ${EMAIL}
 - Prise de rendez-vous en ligne : ${RDV}
 - Bilan réflexes (enfant, ado, adulte) : 90 minutes, 95 €
-- Consultation de suivi : 45 minutes, 65 €, toutes les 3 à 4 semaines
+- Consultation de suivi : 45 minutes, 65 €, toutes les 4 à 5 semaines
 - Jours de présence : Sandy le lundi, le mercredi et le vendredi ; Marjorie le mardi et le samedi
 - Le cabinet n'établit pas de diagnostic médical ; les séances complètent les suivis existants
 

@@ -1,25 +1,29 @@
 ---
-title: "Le réflexe de Moro peut perturber le sommeil de ton enfant"
+title: Le réflexe de Moro peut perturber le sommeil de ton enfant
 date: 2026-07-26
-description: "Ton enfant se réveille en sursaut ou dort les bras en croix ? Repère les signes d'un réflexe de Moro actif et teste 3 mouvements doux dès ce soir."
+description: >-
+  Ton enfant se réveille en sursaut, fait souvent des cauchemars, te rejoint
+  dans ton lit car il n'arrive pas à se rendormir seul ? Repère les signes d'un
+  réflexe de Moro actif et teste 3 mouvements doux dès ce soir.
 cover: /img/blog/couvertures/moro-sommeil.jpg
 tags:
-  - "réflexe de Moro"
-  - "sommeil enfant"
-  - "réveils nocturnes"
-  - "sursaut nocturne"
-  - "réflexes archaïques"
-  - "système nerveux enfant"
-  - "hypersensibilité sensorielle"
+  - réflexe de Moro
+  - sommeil enfant
+  - réveils nocturnes
+  - sursaut nocturne
+  - réflexes archaïques
+  - système nerveux enfant
+  - hypersensibilité sensorielle
 brouillon: true
-meta_title: "Le réflexe de Moro peut perturber le sommeil de ton enfant"
-meta_description: "Ton enfant dort mal et se réveille en sursaut ? Le réflexe de Moro peut jouer un rôle. Repère ses signes et teste 3 mouvements doux dès ce soir."
-ancienne_adresse: "mon-enfant-dort-mal-et-si-c-était-le-réflexe-de-moro"
+meta_title: Le réflexe de Moro peut perturber le sommeil de ton enfant
+meta_description: >-
+  Ton enfant dort mal et se réveille en sursaut ? Le réflexe de Moro peut jouer
+  un rôle. Repère ses signes et teste 3 mouvements doux dès ce soir.
+ancienne_adresse: mon-enfant-dort-mal-et-si-c-était-le-réflexe-de-moro
 ---
-
 ![Un enfant caché sous sa couette, avec le titre « mon enfant dort mal : »](/img/blog/mon-enfant-dort-mal-et-si-c-etait-le-reflexe-de-moro-1.jpg)
 
-Ton enfant se réveille en sursaut, dort les bras en croix, sursaute au moindre bruit ? Ce n'est peut-être pas une question de rituel du soir, mais de réflexe de Moro resté actif.
+Ton enfant se réveille en sursaut, fait souvent des cauchemars, te rejoint dans ton lit car il n'arrive pas à se rendormir seul , sursaute au moindre bruit ? Ce n'est peut-être pas une question de rituel du soir, mais de réflexe de Moro resté actif.
 
 Son système nerveux doit d'abord se sentir en sécurité avant que le sommeil puisse suivre. Dans ce mini-guide, tu trouveras :
 
@@ -54,19 +58,19 @@ Coche ce qui parle pour ton enfant :
 
 Ces mouvements sont doux et sans risque. Ils demandent seulement quelques minutes, dans un moment calme avant le coucher.
 
-### Mouvement 1 : le tournesol
+### Mouvement 1 : l'étoile
 
 Allongé sur le dos, ton enfant écarte bras et jambes en étoile, puis les ramène doucement au centre du corps, comme pour se faire un câlin à lui-même. Répéter 5 à 8 fois, lentement.
 
 ### Mouvement 2 : le koala
 
-Ton enfant est assis, tu places tes mains sous ses bras et tu le berces doucement d'un côté à l'autre, en gardant un contact stable et sécurisant. 1 à 2 minutes.
+Ton enfant est assis contre toi, tu places tes mains sous ses bras et tu le berces doucement d'un côté à l'autre, en gardant un contact stable et sécurisant. 1 à 2 minutes.
 
 ### Mouvement 3 : l'enveloppement
 
 Un câlin ferme et enveloppant, bras autour du corps, maintenu 20 à 30 secondes, en respirant calmement avec lui. Ce contact profond aide le système nerveux à comprendre qu'il n'y a pas de danger.
 
-Tu peux proposer cet enveloppement en installant un plaid tout doux autour de ton enfant.
+Tu peux proposer cet enveloppement en installant un plaid tout doux autour de ton enfant ou en faisant rouler une peluche sur lui.
 
 *À faire un par un, en douceur, jamais en force. Si ton enfant montre un inconfort, on arrête et on observe.*
 
@@ -90,6 +94,6 @@ Non. Elle t'aide à repérer des signes, mais pour savoir si un réflexe est int
 
 Ces mouvements sont doux et sans risque. Fais-les un par un, en douceur, jamais en force. Si ton enfant montre un inconfort, on arrête et on observe.
 
-🌿 Sandy, praticienne & formatrice en réflexes archaïques\
-Maman de 2 garçons neuroatypiques, ex instit\
+🌿 Sandy, praticienne &amp; formatrice en réflexes archaïques  
+Maman de 2 garçons neuroatypiques, ex instit  
 📍 Obernai / Strasbourg

@@ -51,6 +51,8 @@ const cabinet = {
   potentialAction: { '@type': 'ReserveAction', target: RDV, name: 'Prendre rendez-vous' },
   sameAs: [INSTA],
 };
+// Nom du site affiché par Google au-dessus du résultat (au lieu du nom de domaine)
+const siteLd = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': PROD_URL + '/#site', name: SITE_NAME, alternateName: ['ABC des réflexes', 'abcdesreflexes'], url: PROD_URL + '/', publisher: { '@id': PROD_URL + '/#cabinet' } };
 const nav = [
   ['/#consultations', 'Consultations', 'consultations'],
   ['/#sandy', 'Qui suis-je', 'sandy'],
@@ -85,6 +87,7 @@ const nav = [
 <meta name="twitter:image" content={ogImage}>
 <meta name="twitter:image:alt" content={imageAlt}>
 <script type="application/ld+json" set:html={JSON.stringify(cabinet)}></script>
+{path === '/' && <script type="application/ld+json" set:html={JSON.stringify(siteLd)}></script>}
 {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)}></script>)}
 <style is:global>html,body{overflow-x:clip}</style>
 </head>
